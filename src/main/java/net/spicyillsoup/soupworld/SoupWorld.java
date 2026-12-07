@@ -7,10 +7,14 @@ import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
 import net.minecraftforge.event.server.ServerStartingEvent;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
+import net.minecraftforge.fml.ModList;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
+import net.spicyillsoup.soupworld.block.SWblocks;
+import net.spicyillsoup.soupworld.item.CreativeTab;
+import net.spicyillsoup.soupworld.item.SWItems;
 import org.slf4j.Logger;
 
 // The value here should match an entry in the META-INF/mods.toml file
@@ -22,9 +26,19 @@ public class SoupWorld
     // Directly reference a slf4j logger
     private static final Logger LOGGER = LogUtils.getLogger();
 
+    public static final String VANILLA_BACKPORT_ID = "vanillabackport";
+
+    public static boolean hasVanillaBackport() {
+        return ModList.get().isLoaded(VANILLA_BACKPORT_ID);
+    }
+
     public SoupWorld(FMLJavaModLoadingContext context)
     {
         IEventBus modEventBus = context.getModEventBus();
+
+        CreativeTab.register(modEventBus);
+        SWblocks.register(modEventBus);
+        SWItems.register(modEventBus);
 
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);

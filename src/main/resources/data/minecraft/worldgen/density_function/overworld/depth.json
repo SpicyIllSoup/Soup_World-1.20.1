@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:add",
+  "argument1": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:y_clamped_gradient",
+      "from_y": -64,
+      "to_y": 320,
+      "from_value": 1.5,
+      "to_value": -1.5
+    },
+    "argument2": "minecraft:overworld/offset"
+  },
+  "argument2": {
+    "type": "minecraft:mul",
+    "argument1": {
+      "type": "minecraft:mul",
+      "argument1": 0.9,
+      "argument2": {
+        "type": "minecraft:clamp",
+        "input": {
+          "type": "minecraft:add",
+          "argument1": 0.5,
+          "argument2": "soupworld:raw_continents"
+        },
+        "min": -0.4,
+        "max": 0.0
+      }
+    },
+    "argument2": {
+      "type": "minecraft:clamp",
+      "input": {
+        "type": "minecraft:add",
+        "argument1": 3.6667,
+        "argument2": {
+          "type": "minecraft:mul",
+          "argument1": -6.6667,
+          "argument2": "soupworld:temperature"
+        }
+      },
+      "min": 0.0,
+      "max": 1.0
+    }
+  }
+}
