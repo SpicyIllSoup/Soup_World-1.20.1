@@ -4,8 +4,12 @@
   "block.soupworld.umbral_wart_block": "Umbral wart block",
   "block.soupworld.umbral_nylium": "Umbral nylium",
   "block.soupworld.twisted_shroomlight": "Twisted Shroomlight",
+  "block.soupworld.raw_ignite": "Raw Ignite",
+  "block.soupworld.glowing_obsidian": "Glowing Obsidian",
 
   "item.soupworld.black_ash": "Black ash",
+  "item.soupworld.ignite_ingot": "Ignite ingot",
+  "item.soupworld.strider_bucket": "Strider Bucket",
 
   "creativetab.mod_tab": "Soup's World"
 }

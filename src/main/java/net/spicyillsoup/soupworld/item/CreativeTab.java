@@ -24,6 +24,10 @@ public class CreativeTab {
                         output.accept(SWblocks.UMBRAL_WART_BLOCK.get());
                         output.accept(SWblocks.UMBRAL_NYLIUM.get());
                         output.accept(SWblocks.TWISTED_SHROOMLIGHT.get());
+                        output.accept(SWblocks.RAW_IGNITE.get());
+                        output.accept(SWblocks.GLOWING_OBSIDIAN.get());
+                        output.accept(SWItems.IGNITE_INGOT.get());
+                        output.accept(SWItems.STRIDER_BUCKET.get());
                     }))
                     .build());
     public static void register (IEventBus eventBus)

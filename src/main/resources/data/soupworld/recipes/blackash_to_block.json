@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "soupworld:black_ash"
+    }
+  },
+  "result": {
+    "item": "soupworld:black_ash_block"
+  }
+}

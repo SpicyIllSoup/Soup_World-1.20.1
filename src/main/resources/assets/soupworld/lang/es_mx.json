@@ -4,6 +4,10 @@
   "block.soupworld.umbral_wart_block": "Bloque de verrugas de umbral",
   "block.soupworld.umbral_nylium": "Nilio umbral",
   "block.soupworld.twisted_shroomlight": "Hongo luminoso distorcionado",
+  "block.soupworld.raw_ignite": "Ignitio en bruto",
+  "block.soupworld.glowing_obsidian": "Obsidiana brillante",
 
-  "item.soupworld.black_ash": "Ceniza negra"
+  "item.soupworld.black_ash": "Ceniza negra",
+  "item.soupworld.ignite_ingot": "Lingote de ignitio",
+  "item.soupworld.strider_bucket": "Cubeta con strider"
 }
