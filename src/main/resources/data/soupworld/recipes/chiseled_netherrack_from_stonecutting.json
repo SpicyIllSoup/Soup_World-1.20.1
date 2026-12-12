@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "soupworld:polished_netherrack"
+  },
+  "result": "soupworld:chiseled_polished_netherrack"
+}

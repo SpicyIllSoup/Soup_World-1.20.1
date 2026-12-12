@@ -1,6 +1,9 @@
 {
   "values": [
     "soupworld:raw_ignite",
+    "soupworld:ignite_block",
+    "soupworld:ignite_tiles",
+    "soupworld:ignite_pillar",
     "soupworld:glowing_obsidian"
   ]
 }

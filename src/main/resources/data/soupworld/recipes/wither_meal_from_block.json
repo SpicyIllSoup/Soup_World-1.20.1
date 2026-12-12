@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "soupworld:wither_bone_block"
+    }
+  ],
+  "result": {
+    "item": "soupworld:wither_bone_meal",
+    "count": 9
+  }
+}

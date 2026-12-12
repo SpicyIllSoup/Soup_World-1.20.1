@@ -1,6 +1,13 @@
 package net.spicyillsoup.soupworld;
 
 import com.mojang.logging.LogUtils;
+import net.minecraft.core.Position;
+import net.minecraft.core.dispenser.AbstractProjectileDispenseBehavior;
+import net.minecraft.world.entity.projectile.AbstractArrow;
+import net.minecraft.world.entity.projectile.Projectile;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.DispenserBlock;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
@@ -13,9 +20,13 @@ import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.spicyillsoup.soupworld.block.SWblocks;
+import net.spicyillsoup.soupworld.block.custom.ModBlockEntities;
+import net.spicyillsoup.soupworld.entity.AshenArrow;
+import net.spicyillsoup.soupworld.entity.ModEntities;
 import net.spicyillsoup.soupworld.item.CreativeTab;
 import net.spicyillsoup.soupworld.item.SWItems;
 import org.slf4j.Logger;
+import com.teamabnormals.blueprint.core.util.registry.RegistryHelper;
 
 // The value here should match an entry in the META-INF/mods.toml file
 @Mod(SoupWorld.MOD_ID)
@@ -32,6 +43,8 @@ public class SoupWorld
         return ModList.get().isLoaded(VANILLA_BACKPORT_ID);
     }
 
+    public static final RegistryHelper REGISTRY_HELPER = new RegistryHelper(MOD_ID);
+
     public SoupWorld(FMLJavaModLoadingContext context)
     {
         IEventBus modEventBus = context.getModEventBus();
@@ -39,6 +52,8 @@ public class SoupWorld
         CreativeTab.register(modEventBus);
         SWblocks.register(modEventBus);
         SWItems.register(modEventBus);
+        ModBlockEntities.register(modEventBus);
+        ModEntities.register(modEventBus);
 
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
@@ -55,6 +70,14 @@ public class SoupWorld
 
     private void commonSetup(final FMLCommonSetupEvent event)
     {
+        DispenserBlock.registerBehavior(SWItems.ASHEN_ARROW.get(), new AbstractProjectileDispenseBehavior() {
+            @Override
+            protected Projectile getProjectile(Level level, Position position, ItemStack stack) {
+                AshenArrow arrow = new AshenArrow(level, position.x(), position.y(), position.z());
+                arrow.pickup = AbstractArrow.Pickup.ALLOWED;
+                return arrow;
+            }
+        });
     }
 
     // Add the example block item to the building blocks tab

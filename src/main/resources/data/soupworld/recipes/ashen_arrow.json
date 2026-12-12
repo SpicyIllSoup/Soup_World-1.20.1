@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "#f#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "soupworld:black_ash"
+    },
+    "f": {
+      "item": "minecraft:arrow"
+    }
+  },
+  "result": {
+    "item": "soupworld:ashen_arrow"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:glowstone"
+    }
+  },
+  "result": {
+    "item": "soupworld:polished_glowstone",
+    "count": 4
+  }
+}

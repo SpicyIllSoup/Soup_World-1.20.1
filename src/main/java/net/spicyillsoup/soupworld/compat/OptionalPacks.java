@@ -21,7 +21,7 @@ public class OptionalPacks {
         if (!SoupWorld.hasVanillaBackport()) return;
 
         Path root = ModList.get().getModFileById(SoupWorld.MOD_ID).getFile()
-                .findResource("optional_packs/vanillabackport");
+                .findResource("data/soupworld/optional_packs/vanillabackport");
         Pack pack = Pack.readMetaAndCreate(
                 "soupworld_vanillabackport",
                 Component.literal("Soup World + Vanilla Backport"),

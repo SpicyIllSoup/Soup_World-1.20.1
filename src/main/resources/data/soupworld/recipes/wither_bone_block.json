@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "soupworld:wither_bone_meal"
+    }
+  },
+  "result": {
+    "item": "soupworld:wither_bone_block"
+  }
+}

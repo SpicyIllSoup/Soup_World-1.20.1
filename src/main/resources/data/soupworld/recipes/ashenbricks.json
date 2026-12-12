@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#b",
+    "b#"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:nether_brick"
+    },
+    "b": {
+      "item": "soupworld:black_ash"
+    }
+  },
+  "result": {
+    "item": "soupworld:ashen_nether_bricks"
+  }
+}

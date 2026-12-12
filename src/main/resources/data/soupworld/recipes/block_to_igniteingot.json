@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "soupworld:ignite_block"
+    }
+  ],
+  "result": {
+    "item": "soupworld:ignite_ingot",
+    "count": 9
+  }
+}
