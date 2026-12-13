@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "soupworld:wither_bone_meal"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_wither_bone": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "soupworld:wither_bone"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_wither_bone",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "soupworld:wither_bone_meal"
+    ]
+  },
+  "sends_telemetry_event": false
+}

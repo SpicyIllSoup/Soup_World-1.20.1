@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": {
+      "item": "minecraft:redstone"
+    },
+    "b": {
+      "item": "minecraft:shroomlight"
+    }
+  },
+  "pattern": [
+    " # ",
+    "#b#",
+    " # "
+  ],
+  "result": {
+    "item": "soupworld:shroomlamp"
+  },
+  "show_notification": true
+}

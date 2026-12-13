@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "soupworld:block/shroomlamp"
+    },
+    "lit=true": {
+      "model": "soupworld:block/shroomlamp_on"
+    }
+  }
+}

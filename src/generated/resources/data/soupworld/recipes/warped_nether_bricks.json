@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": {
+      "item": "minecraft:nether_brick"
+    },
+    "b": {
+      "item": "soupworld:warped_wart"
+    }
+  },
+  "pattern": [
+    "#b",
+    "b#"
+  ],
+  "result": {
+    "item": "soupworld:warped_nether_bricks"
+  },
+  "show_notification": true
+}

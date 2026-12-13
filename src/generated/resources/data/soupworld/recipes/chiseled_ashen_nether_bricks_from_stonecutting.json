@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "soupworld:ashen_nether_bricks"
+  },
+  "result": "soupworld:chiseled_ashen_nether_bricks"
+}

@@ -1,0 +1,7 @@
+// 1.20.1	2026-12-12T18:37:05.7596176	Tags for minecraft:block mod id soupworld
+9bd584796883e4fc74a6c5657a448d209aee67bd data/minecraft/tags/blocks/mineable/axe.json
+5758ba4440cdeefff3b290429ed05d162d610682 data/minecraft/tags/blocks/mineable/hoe.json
+d3c91fc3ecd7b26c6ac2065a67f9f84b12c7dc8a data/minecraft/tags/blocks/mineable/pickaxe.json
+cef224b08f39266df415003ed709296051986ea5 data/minecraft/tags/blocks/mineable/shovel.json
+d60d70e220b9a37e68f66a9f5695079263e6c0dd data/minecraft/tags/blocks/needs_diamond_tool.json
+96287a7284431c4fda7a93b565acfbb040f99ec5 data/soupworld/tags/blocks/nether_vegetation.json

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "soupworld:block/ignite_pillar_top",
+    "side": "soupworld:block/ignite_pillar"
+  }
+}
