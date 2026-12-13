@@ -1,8 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "count": 1,
-  "ingredient": {
-    "item": "soupworld:polished_glowstone"
-  },
-  "result": "soupworld:chiseled_polished_glowstone"
-}

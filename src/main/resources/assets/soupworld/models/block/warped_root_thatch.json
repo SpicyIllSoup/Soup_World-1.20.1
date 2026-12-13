@@ -1,8 +1,0 @@
-{
-  "parent": "blueprint:block/template_thatch",
-  "render_type": "minecraft:cutout_mipped",
-  "textures": {
-    "thatch": "soupworld:block/warped_root_thatch",
-    "extrudes": "soupworld:block/warped_root_thatch_extrudes"
-  }
-}
