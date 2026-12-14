@@ -1,11 +1,13 @@
 package net.spicyillsoup.soupworld.block;
 
 import com.teamabnormals.blueprint.common.block.thatch.ThatchBlock;
+import com.teamabnormals.blueprint.common.block.thatch.ThatchSlabBlock;
+import com.teamabnormals.blueprint.common.block.thatch.ThatchStairBlock;
 import com.teamabnormals.blueprint.core.util.registry.BlockSubRegistryHelper;
-import net.minecraft.world.item.BlockItem;
-import net.minecraft.world.item.Item;
+import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
@@ -19,8 +21,6 @@ import net.spicyillsoup.soupworld.block.custom.WorldChestBlock;
 import net.spicyillsoup.soupworld.client.WorldChestItemRenderer;
 import net.spicyillsoup.soupworld.item.SWItems;
 
-import java.util.function.Supplier;
-
 public class SWblocks
 {
     public static final DeferredRegister<Block> BLOCKS =
@@ -28,73 +28,136 @@ public class SWblocks
     private static final BlockSubRegistryHelper HELPER =
             new BlockSubRegistryHelper(SoupWorld.REGISTRY_HELPER, SWItems.ITEMS, BLOCKS);
 
-    public static final RegistryObject<Block> BLACK_ASH_BLOCK = registerBlock("black_ash_block",
+    public static final RegistryObject<Block> BLACK_ASH_BLOCK = HELPER.createBlock("black_ash_block",
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.SAND)));
-    public static final RegistryObject<Block> ASHEN_NETHER_BRICKS = registerBlock("ashen_nether_bricks",
-            () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHER_BRICKS)));
-    public static final RegistryObject<Block> CHISELED_ASHEN_NETHER_BRICKS = registerBlock("chiseled_ashen_nether_bricks",
-            () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHER_BRICKS)));
-    public static final RegistryObject<Block> CRACKED_ASHEN_NETHER_BRICKS = registerBlock("cracked_ashen_nether_bricks",
-            () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHER_BRICKS)));
 
-    public static final RegistryObject<Block> CHISELED_CRIMSON_NETHER_BRICKS = registerBlock("chiseled_crimson_nether_bricks",
+    public static final RegistryObject<Block> ASHEN_NETHER_BRICKS = HELPER.createBlock("ashen_nether_bricks",
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHER_BRICKS)));
-    public static final RegistryObject<Block> CRACKED_CRIMSON_NETHER_BRICKS = registerBlock("cracked_crimson_nether_bricks",
+    public static final RegistryObject<Block> CHISELED_ASHEN_NETHER_BRICKS = HELPER.createBlock("chiseled_ashen_nether_bricks",
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHER_BRICKS)));
+    public static final RegistryObject<Block> CRACKED_ASHEN_NETHER_BRICKS = HELPER.createBlock("cracked_ashen_nether_bricks",
+            () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHER_BRICKS)));
+    public static final RegistryObject<Block> ASHEN_NETHER_BRICKS_STAIRS = HELPER.createBlock("ashen_nether_bricks_stairs",
+            () -> new StairBlock(()->SWblocks.ASHEN_NETHER_BRICKS.get().defaultBlockState(),
+                    BlockBehaviour.Properties.copy(Blocks.NETHER_BRICKS)));
+    public static final RegistryObject<Block> ASHEN_NETHER_BRICKS_SLAB = HELPER.createBlock("ashen_nether_bricks_slab",
+            () -> new SlabBlock(BlockBehaviour.Properties.copy(Blocks.NETHER_BRICKS)));
+    public static final RegistryObject<Block> ASHEN_NETHER_BRICKS_WALL = HELPER.createBlock("ashen_nether_bricks_wall",
+            () -> new WallBlock(BlockBehaviour.Properties.copy(Blocks.NETHER_BRICKS)));
+    public static final RegistryObject<Block> ASHEN_NETHER_BRICKS_FENCE = HELPER.createBlock("ashen_nether_bricks_fence",
+            () -> new FenceBlock(BlockBehaviour.Properties.copy(Blocks.NETHER_BRICKS)));
 
-    public static final RegistryObject<Block> WARPED_NETHER_BRICKS = registerBlock("warped_nether_bricks",
+    public static final RegistryObject<Block> CHISELED_CRIMSON_NETHER_BRICKS = HELPER.createBlock("chiseled_crimson_nether_bricks",
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHER_BRICKS)));
-    public static final RegistryObject<Block> CHISELED_WARPED_NETHER_BRICKS = registerBlock("chiseled_warped_nether_bricks",
+    public static final RegistryObject<Block> CRACKED_CRIMSON_NETHER_BRICKS = HELPER.createBlock("cracked_crimson_nether_bricks",
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHER_BRICKS)));
-    public static final RegistryObject<Block> CRACKED_WARPED_NETHER_BRICKS = registerBlock("cracked_warped_nether_bricks",
-            () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHER_BRICKS)));
+    public static final RegistryObject<Block> CRIMSON_NETHER_BRICKS_FENCE = HELPER.createBlock("crimson_nether_bricks_fence",
+            () -> new FenceBlock(BlockBehaviour.Properties.copy(Blocks.NETHER_BRICKS)));
 
-    public static final RegistryObject<Block> BOOMSTONE = registerBlock("boomstone",
+    public static final RegistryObject<Block> WARPED_NETHER_BRICKS = HELPER.createBlock("warped_nether_bricks",
+            () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHER_BRICKS)));
+    public static final RegistryObject<Block> CHISELED_WARPED_NETHER_BRICKS = HELPER.createBlock("chiseled_warped_nether_bricks",
+            () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHER_BRICKS)));
+    public static final RegistryObject<Block> CRACKED_WARPED_NETHER_BRICKS = HELPER.createBlock("cracked_warped_nether_bricks",
+            () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHER_BRICKS)));
+    public static final RegistryObject<Block> WARPED_NETHER_BRICKS_STAIRS = HELPER.createBlock("warped_nether_bricks_stairs",
+            () -> new StairBlock(()->SWblocks.WARPED_NETHER_BRICKS.get().defaultBlockState(),
+                    BlockBehaviour.Properties.copy(Blocks.NETHER_BRICKS)));
+    public static final RegistryObject<Block> WARPED_NETHER_BRICKS_SLAB = HELPER.createBlock("warped_nether_bricks_slab",
+            () -> new SlabBlock(BlockBehaviour.Properties.copy(Blocks.NETHER_BRICKS)));
+    public static final RegistryObject<Block> WARPED_NETHER_BRICKS_WALL = HELPER.createBlock("warped_nether_bricks_wall",
+            () -> new WallBlock(BlockBehaviour.Properties.copy(Blocks.NETHER_BRICKS)));
+    public static final RegistryObject<Block> WARPED_NETHER_BRICKS_FENCE = HELPER.createBlock("warped_nether_bricks_fence",
+            () -> new FenceBlock(BlockBehaviour.Properties.copy(Blocks.NETHER_BRICKS)));
+
+    public static final RegistryObject<Block> BOOMSTONE = HELPER.createBlock("boomstone",
             () -> new Boomstone(BlockBehaviour.Properties.copy(Blocks.STONE)));
 
-    public static final RegistryObject<Block> POLISHED_NETHERRACK = registerBlock("polished_netherrack",
+    public static final RegistryObject<Block> POLISHED_NETHERRACK = HELPER.createBlock("polished_netherrack",
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHERRACK)));
-    public static final RegistryObject<Block> CHISELED_POLISHED_NETHERRACK = registerBlock("chiseled_polished_netherrack",
+    public static final RegistryObject<Block> POLISHED_NETHERRACK_STAIRS = HELPER.createBlock("polished_netherrack_stairs",
+            () -> new StairBlock(()->SWblocks.POLISHED_NETHERRACK.get().defaultBlockState(),
+                    BlockBehaviour.Properties.copy(Blocks.NETHERRACK)));
+    public static final RegistryObject<Block> POLISHED_NETHERRACK_SLAB = HELPER.createBlock("polished_netherrack_slab",
+            () -> new SlabBlock(BlockBehaviour.Properties.copy(Blocks.NETHERRACK)));
+    public static final RegistryObject<Block> POLISHED_NETHERRACK_WALL = HELPER.createBlock("polished_netherrack_wall",
+            () -> new WallBlock(BlockBehaviour.Properties.copy(Blocks.NETHERRACK)));
+    public static final RegistryObject<Block> CHISELED_POLISHED_NETHERRACK = HELPER.createBlock("chiseled_polished_netherrack",
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHERRACK)));
 
-    public static final RegistryObject<Block> POLISHED_GLOWSTONE = registerBlock("polished_glowstone",
+    public static final RegistryObject<Block> POLISHED_GLOWSTONE = HELPER.createBlock("polished_glowstone",
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.GLOWSTONE)));
-    public static final RegistryObject<Block> CHISELED_POLISHED_GLOWSTONE = registerBlock("chiseled_polished_glowstone",
+    public static final RegistryObject<Block> CHISELED_POLISHED_GLOWSTONE = HELPER.createBlock("chiseled_polished_glowstone",
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.GLOWSTONE)));
 
-    public static final RegistryObject<Block> UMBRAL_WART_BLOCK = registerBlock("umbral_wart_block",
+    public static final RegistryObject<Block> UMBRAL_WART_BLOCK = HELPER.createBlock("umbral_wart_block",
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.WARPED_WART_BLOCK)));
-    public static final RegistryObject<Block> UMBRAL_NYLIUM = registerBlock("umbral_nylium",
+    public static final RegistryObject<Block> UMBRAL_NYLIUM = HELPER.createBlock("umbral_nylium",
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.CRIMSON_NYLIUM)));
 
-    public static final RegistryObject<Block> TWISTED_SHROOMLIGHT = registerBlock("twisted_shroomlight",
+    public static final RegistryObject<Block> TWISTED_SHROOMLIGHT = HELPER.createBlock("twisted_shroomlight",
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.SHROOMLIGHT).lightLevel(state -> 10)));
-    public static final RegistryObject<Block> HOLLOW_TWISTED_SHROOMLIGHT = registerBlock("hollow_twisted_shroomlight",
+    public static final RegistryObject<Block> HOLLOW_TWISTED_SHROOMLIGHT = HELPER.createBlock("hollow_twisted_shroomlight",
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.SHROOMLIGHT).lightLevel(state -> 3)));
-    public static final RegistryObject<Block> HOLLOW_SHROOMLIGHT = registerBlock("hollow_shroomlight",
+    public static final RegistryObject<Block> HOLLOW_SHROOMLIGHT = HELPER.createBlock("hollow_shroomlight",
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.SHROOMLIGHT).lightLevel(state -> 5)));
 
-    public static final RegistryObject<Block> SHROOMLAMP = registerBlock("shroomlamp",
+    public static final RegistryObject<Block> SHROOMLAMP = HELPER.createBlock("shroomlamp",
             () -> new RedstoneLampBlock(BlockBehaviour.Properties.copy(Blocks.REDSTONE_LAMP)));
-    public static final RegistryObject<Block> TWISTED_SHROOMLAMP = registerBlock("twisted_shroomlamp",
+    public static final RegistryObject<Block> TWISTED_SHROOMLAMP = HELPER.createBlock("twisted_shroomlamp",
             () -> new RedstoneLampBlock(BlockBehaviour.Properties.copy(Blocks.REDSTONE_LAMP).lightLevel(state ->10)));
 
-    public static final RegistryObject<Block> RAW_IGNITE = registerBlock("raw_ignite",
+    public static final RegistryObject<Block> RAW_IGNITE = HELPER.createBlock("raw_ignite",
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.ANCIENT_DEBRIS).destroyTime(10.0F)));
-    public static final RegistryObject<Block> IGNITE_BLOCK = registerBlock("ignite_block",
+    public static final RegistryObject<Block> IGNITE_BLOCK = HELPER.createBlock("ignite_block",
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHERITE_BLOCK).destroyTime(10.0F)));
-    public static final RegistryObject<Block> IGNITE_PILLAR = registerBlock("ignite_pillar",
+    public static final RegistryObject<Block> IGNITE_PILLAR = HELPER.createBlock("ignite_pillar",
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHERITE_BLOCK).destroyTime(10.0F)));
-    public static final RegistryObject<Block> IGNITE_TILES = registerBlock("ignite_tiles",
+    public static final RegistryObject<Block> IGNITE_TILES = HELPER.createBlock("ignite_tiles",
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHERITE_BLOCK).destroyTime(10.0F)));
+    public static final RegistryObject<Block> CHISELED_IGNITE_TILES = HELPER.createBlock("chiseled_ignite_tiles",
+            () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHERITE_BLOCK).destroyTime(10.0F)));
+    public static final RegistryObject<Block> IGNITE_BARS = HELPER.createBlock("ignite_bars",
+            () -> new IronBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.NETHERITE_BLOCK)
+                    .destroyTime(10.0F)));
 
-    public static final RegistryObject<Block> GLOWING_OBSIDIAN = registerBlock("glowing_obsidian",
+    public static final RegistryObject<Block> HEATED_RAW_IGNITE = HELPER.createBlock("heated_raw_ignite",
+            () -> new Block(BlockBehaviour.Properties.copy(Blocks.ANCIENT_DEBRIS).destroyTime(10.0F).lightLevel(state->1)));
+    public static final RegistryObject<Block> HEATED_IGNITE_BLOCK = HELPER.createBlock("heated_ignite_block",
+            () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHERITE_BLOCK).destroyTime(10.0F).lightLevel(state->1)));
+    public static final RegistryObject<Block> HEATED_IGNITE_PILLAR = HELPER.createBlock("heated_ignite_pillar",
+            () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHERITE_BLOCK).destroyTime(10.0F).lightLevel(state->1)));
+    public static final RegistryObject<Block> HEATED_IGNITE_TILES = HELPER.createBlock("heated_ignite_tiles",
+            () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHERITE_BLOCK).destroyTime(10.0F).lightLevel(state->1)));
+    public static final RegistryObject<Block> HEATED_CHISELED_IGNITE_TILES = HELPER.createBlock("heated_chiseled_ignite_tiles",
+            () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHERITE_BLOCK).destroyTime(10.0F).lightLevel(state->1)));
+    public static final RegistryObject<Block> HEATED_IGNITE_BARS = HELPER.createBlock("heated_ignite_bars",
+            () -> new IronBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.NETHERITE_BLOCK)
+                    .destroyTime(10.0F).lightLevel(state->1)));
+
+    public static final RegistryObject<Block> GLOWING_OBSIDIAN = HELPER.createBlock("glowing_obsidian",
             () -> new GlowingObsidian(BlockBehaviour.Properties.copy(Blocks.OBSIDIAN).lightLevel(state -> 5)));
 
-    public static final RegistryObject<Block> CHARRED_PLANKS = registerBlock("charred_planks",
+    public static final RegistryObject<Block> CHARRED_PLANKS = HELPER.createBlock("charred_planks",
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.OAK_PLANKS)));
+    public static final RegistryObject<Block> CHARRED_STAIRS = HELPER.createBlock("charred_stairs",
+            () -> new StairBlock(()->SWblocks.CHARRED_PLANKS.get().defaultBlockState(),
+                    BlockBehaviour.Properties.copy(Blocks.OAK_PLANKS)));
+    public static final RegistryObject<Block> CHARRED_SLAB = HELPER.createBlock("charred_slab",
+            () -> new SlabBlock(BlockBehaviour.Properties.copy(Blocks.OAK_PLANKS)));
+    public static final RegistryObject<Block> CHARRED_FENCE = HELPER.createBlock("charred_fence",
+            () -> new FenceBlock(BlockBehaviour.Properties.copy(Blocks.OAK_PLANKS)));
+    public static final RegistryObject<Block> CHARRED_FENCE_GATE = HELPER.createBlock("charred_fence_gate",
+            () -> new FenceGateBlock(BlockBehaviour.Properties.copy(Blocks.OAK_PLANKS),
+                    SoundEvents.FENCE_GATE_OPEN, SoundEvents.FENCE_GATE_CLOSE));
+    public static final RegistryObject<Block> CHARRED_PRESSURE_PLATE = HELPER.createBlock("charred_pressure_plate",
+            () -> new PressurePlateBlock(PressurePlateBlock.Sensitivity.EVERYTHING,
+                    BlockBehaviour.Properties.copy(Blocks.OAK_PLANKS), BlockSetType.OAK));
+    public static final RegistryObject<Block> CHARRED_BUTTON = HELPER.createBlock("charred_button",
+            () -> new ButtonBlock(BlockBehaviour.Properties.copy(Blocks.OAK_PLANKS)
+                    , BlockSetType.OAK, 10, true));
 
-    public static final RegistryObject<Block> WITHER_BONE_BLOCK = registerBlock("wither_bone_block",
+    public static final RegistryObject<Block> WITHER_BONE_BLOCK = HELPER.createBlock("wither_bone_block",
             () -> new RotatedPillarBlock(BlockBehaviour.Properties.copy(Blocks.BONE_BLOCK)));
 
     public static final RegistryObject<Block> CRIMSON_NYLIUM_PATH = HELPER.createBlock("crimson_nylium_path",
@@ -112,14 +175,17 @@ public class SWblocks
 
     public static final RegistryObject<Block> CRIMSON_ROOT_THATCH = HELPER.createBlock("crimson_root_thatch",
             () -> new ThatchBlock(BlockBehaviour.Properties.copy(Blocks.HAY_BLOCK)));
+    public static final RegistryObject<Block> CRIMSON_ROOT_THATCH_SLAB = HELPER.createBlock("crimson_root_thatch_slab",
+            () -> new ThatchSlabBlock(BlockBehaviour.Properties.copy(Blocks.HAY_BLOCK)));
+    public static final RegistryObject<Block> CRIMSON_ROOT_THATCH_STAIRS = HELPER.createBlock("crimson_root_thatch_stairs",
+            () -> new ThatchStairBlock(SWblocks.CRIMSON_ROOT_THATCH.get().defaultBlockState(), BlockBehaviour.Properties.copy(Blocks.HAY_BLOCK)));
+
     public static final RegistryObject<Block> WARPED_ROOT_THATCH = HELPER.createBlock("warped_root_thatch",
             () -> new ThatchBlock(BlockBehaviour.Properties.copy(Blocks.HAY_BLOCK)));
-
-    private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block) {
-        RegistryObject<T> registered = BLOCKS.register(name, block);
-        SWItems.ITEMS.register(name, () -> new BlockItem(registered.get(), new Item.Properties()));
-        return registered;
-    }
+    public static final RegistryObject<Block> WARPED_ROOT_THATCH_SLAB = HELPER.createBlock("warped_root_thatch_slab",
+            () -> new ThatchSlabBlock(BlockBehaviour.Properties.copy(Blocks.HAY_BLOCK)));
+    public static final RegistryObject<Block> WARPED_ROOT_THATCH_STAIRS = HELPER.createBlock("warped_root_thatch_stairs",
+            () -> new ThatchStairBlock(SWblocks.WARPED_ROOT_THATCH.get().defaultBlockState(), BlockBehaviour.Properties.copy(Blocks.HAY_BLOCK)));
 
     public static void register(IEventBus eventBus) {
         BLOCKS.register(eventBus);

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "soupworld:block/ashen_nether_bricks_slab"
+    },
+    "type=double": {
+      "model": "soupworld:block/ashen_nether_bricks"
+    },
+    "type=top": {
+      "model": "soupworld:block/ashen_nether_bricks_slab_top"
+    }
+  }
+}

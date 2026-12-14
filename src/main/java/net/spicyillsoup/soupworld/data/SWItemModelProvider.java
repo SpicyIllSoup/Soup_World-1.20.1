@@ -3,11 +3,18 @@ package net.spicyillsoup.soupworld.data;
 import com.teamabnormals.blueprint.core.data.client.BlueprintItemModelProvider;
 import net.minecraft.client.renderer.block.model.BlockModel;
 import net.minecraft.data.PackOutput;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemDisplayContext;
+import net.minecraft.world.item.MinecartItem;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraftforge.client.model.generators.ModelFile;
 import net.minecraftforge.common.data.ExistingFileHelper;
+import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
+import net.spicyillsoup.soupworld.SoupWorld;
+import net.spicyillsoup.soupworld.block.SWblocks;
 import net.spicyillsoup.soupworld.item.SWItems;
 
 import java.util.List;
@@ -21,6 +28,10 @@ public class SWItemModelProvider extends BlueprintItemModelProvider {
 
     @Override
     protected void registerModels() {
+        FenceItem(SWblocks.ASHEN_NETHER_BRICKS_FENCE, SWblocks.ASHEN_NETHER_BRICKS);
+        FenceItem(SWblocks.WARPED_NETHER_BRICKS_FENCE, SWblocks.WARPED_NETHER_BRICKS);
+        FenceItem(SWblocks.CHARRED_FENCE, SWblocks.CHARRED_PLANKS);
+        ButtonItem(SWblocks.CHARRED_BUTTON, SWblocks.CHARRED_PLANKS);
         for (RegistryObject<Item> item : List.of(
                 SWItems.BLACK_ASH,
                 SWItems.IGNITE_INGOT,
@@ -29,7 +40,9 @@ public class SWItemModelProvider extends BlueprintItemModelProvider {
                 SWItems.RIBS,
                 SWItems.COOKED_RIBS,
                 SWItems.SHROOMFRUIT,
+                SWItems.SHROOMJUICE,
                 SWItems.TWISTED_SHROOMFRUIT,
+                SWItems.TWISTED_SHROOMJUICE,
                 SWItems.GALLOPEDE_SHELL,
                 SWItems.HOGLIN_TUSK,
                 SWItems.WARPED_WART,
@@ -41,7 +54,6 @@ public class SWItemModelProvider extends BlueprintItemModelProvider {
             withExistingParent(name, mcLoc("item/generated")).texture("layer0", modLoc("item/" + name));
         }
 
-        // World chest: el item lo dibuja el BEWLR, por eso el padre es builtin/entity
         getBuilder("world_chest")
                 .parent(new ModelFile.UncheckedModelFile("builtin/entity"))
                 .guiLight(BlockModel.GuiLight.FRONT)
@@ -59,5 +71,14 @@ public class SWItemModelProvider extends BlueprintItemModelProvider {
                     .transform(ItemDisplayContext.FIRST_PERSON_RIGHT_HAND)
                         .rotation(0, 315, 0).translation(0, 0, 0).scale(0.4F, 0.4F, 0.4F).end()
                 .end();
+    }
+    public void FenceItem(RegistryObject<Block> block, RegistryObject<Block> baseBlock){
+        this.withExistingParent(ForgeRegistries.BLOCKS.getKey(block.get()).getPath(), mcLoc("block/fence_inventory"))
+                .texture("texture", new ResourceLocation(SoupWorld.MOD_ID, "block/" + ForgeRegistries.BLOCKS.getKey(baseBlock.get()).getPath()));
+    }
+
+    public void ButtonItem(RegistryObject<Block> block, RegistryObject<Block> baseBlock){
+        this.withExistingParent(ForgeRegistries.BLOCKS.getKey(block.get()).getPath(), mcLoc("block/button_inventory"))
+                .texture("texture", new ResourceLocation(SoupWorld.MOD_ID, "block/" + ForgeRegistries.BLOCKS.getKey(baseBlock.get()).getPath()));
     }
 }

@@ -19,7 +19,6 @@ public class SWBlockLoot extends BlockLootSubProvider {
 
     @Override
     protected void generate() {
-        // Con toque de seda sueltan el bloque; sin él, netherrack (como el nilio vanilla)
         add(SWblocks.CRIMSON_NYLIUM_PATH.get(),
                 block -> createSingleItemTableWithSilkTouch(block, Blocks.NETHERRACK));
         add(SWblocks.WARPED_NYLIUM_PATH.get(),
@@ -27,16 +26,33 @@ public class SWBlockLoot extends BlockLootSubProvider {
         add(SWblocks.UMBRAL_NYLIUM.get(),
                 block -> createSingleItemTableWithSilkTouch(block, Blocks.NETHERRACK));
 
-        // Como el ender chest: toque de seda -> el cofre; si no, 8 de obsidiana llorona
         add(SWblocks.WORLD_CHEST.get(),
                 block -> createSingleItemTableWithSilkTouch(block, Items.CRYING_OBSIDIAN, ConstantValue.exactly(8.0F)));
 
-        // Todo lo demás se suelta a sí mismo
+        add((SWblocks.ASHEN_NETHER_BRICKS_SLAB.get()),
+                block -> createSlabItemTable(SWblocks.ASHEN_NETHER_BRICKS_SLAB.get()));
+        add((SWblocks.WARPED_NETHER_BRICKS_SLAB.get()),
+                block -> createSlabItemTable(SWblocks.WARPED_NETHER_BRICKS_SLAB.get()));
+        add((SWblocks.POLISHED_NETHERRACK_SLAB.get()),
+                block -> createSlabItemTable(SWblocks.POLISHED_NETHERRACK_SLAB.get()));
+        add((SWblocks.CRIMSON_ROOT_THATCH_SLAB.get()),
+                block -> createSlabItemTable(SWblocks.CRIMSON_ROOT_THATCH_SLAB.get()));
+        add((SWblocks.WARPED_ROOT_THATCH_SLAB.get()),
+                block -> createSlabItemTable(SWblocks.WARPED_ROOT_THATCH_SLAB.get()));
+        add((SWblocks.CHARRED_SLAB.get()),
+                block -> createSlabItemTable(SWblocks.CHARRED_SLAB.get()));
+
         Set<Block> special = Set.of(
                 SWblocks.CRIMSON_NYLIUM_PATH.get(),
                 SWblocks.WARPED_NYLIUM_PATH.get(),
                 SWblocks.UMBRAL_NYLIUM.get(),
-                SWblocks.WORLD_CHEST.get());
+                SWblocks.WORLD_CHEST.get(),
+                SWblocks.ASHEN_NETHER_BRICKS_SLAB.get(),
+                SWblocks.WARPED_NETHER_BRICKS_SLAB.get(),
+                SWblocks.POLISHED_NETHERRACK_SLAB.get(),
+                SWblocks.CRIMSON_ROOT_THATCH_SLAB.get(),
+                SWblocks.WARPED_ROOT_THATCH_SLAB.get(),
+                SWblocks.CHARRED_SLAB.get());
         for (RegistryObject<Block> entry : SWblocks.BLOCKS.getEntries()) {
             if (!special.contains(entry.get())) {
                 dropSelf(entry.get());

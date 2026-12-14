@@ -1,6 +1,9 @@
-// 1.20.1	2026-12-12T18:37:05.7596176	Item Models: soupworld
+// 1.20.1	2026-12-13T22:54:24.9583431	Item Models: soupworld
 f86b8b9f61ff57250db37e4a6346c841ec2e44d2 assets/soupworld/models/item/ashen_arrow.json
+cfab5e2642146f31d0eef1803bae3f95d70b41ed assets/soupworld/models/item/ashen_nether_bricks_fence.json
 4f805b17ef7e1af63a209a624cf0d15f4a46a371 assets/soupworld/models/item/black_ash.json
+71561bacda23a12b687c52030c5ffc7948bedc96 assets/soupworld/models/item/charred_button.json
+b64c48f01014edb5a6987e2763534615576df7ed assets/soupworld/models/item/charred_fence.json
 c210a24c94ecbd3e17abd310d2e2c7f1464d8920 assets/soupworld/models/item/cooked_ribs.json
 b23db9e0bc4eebe64fee17b1b4072a0f861ef22b assets/soupworld/models/item/gallopede_shell.json
 38d5ce7c4d6f045d5df42e04b6b8632ccf7937bf assets/soupworld/models/item/hoglin_tusk.json
@@ -8,8 +11,11 @@ b23db9e0bc4eebe64fee17b1b4072a0f861ef22b assets/soupworld/models/item/gallopede_
 0de6471a8531e3af874e64f2553c0b557e8c0c92 assets/soupworld/models/item/ignite_nugget.json
 7a7dc3774c3c52f2382973f1f028e37e30ce6fa0 assets/soupworld/models/item/ribs.json
 1ba497c35bf97947c5e4fde263179d182619c3f5 assets/soupworld/models/item/shroomfruit.json
+e7242cef7450c6ae4912c4fb9a45b2bbb0b1048c assets/soupworld/models/item/shroomjuice.json
 f468fd0d78b2579ffd89754f4edc4c437e0014be assets/soupworld/models/item/strider_bucket.json
 54055e7d883203022327aad58468b7ea9c7800cd assets/soupworld/models/item/twisted_shroomfruit.json
+5df567fe1de74f2a2efe7d1ee63d4c23b3a33eef assets/soupworld/models/item/twisted_shroomjuice.json
+8e918e6e74fdbe70fa21dc5fd34b0b04e9a3ca07 assets/soupworld/models/item/warped_nether_bricks_fence.json
 eead270cb76a6f7ed6f91ef50910a9285594651b assets/soupworld/models/item/warped_spores.json
 70b885ef360b6c814b8d140f49dfb8e4c9e2fc78 assets/soupworld/models/item/warped_wart.json
 a2c3809c702d135238d65794934aaaa961d97e59 assets/soupworld/models/item/wither_bone.json

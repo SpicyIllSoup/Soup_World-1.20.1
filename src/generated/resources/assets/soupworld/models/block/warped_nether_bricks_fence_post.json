@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_post",
+  "textures": {
+    "texture": "soupworld:block/warped_nether_bricks"
+  }
+}

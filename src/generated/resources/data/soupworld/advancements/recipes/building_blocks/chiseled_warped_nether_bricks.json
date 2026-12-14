@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "soupworld:chiseled_warped_nether_bricks"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_warped_nether_bricks": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "soupworld:warped_nether_bricks"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_warped_nether_bricks",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "soupworld:chiseled_warped_nether_bricks"
+    ]
+  },
+  "sends_telemetry_event": false
+}

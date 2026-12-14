@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": {
+      "item": "soupworld:charred_planks"
+    },
+    "r": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "#r#",
+    "#r#"
+  ],
+  "result": {
+    "count": 3,
+    "item": "soupworld:charred_fence"
+  },
+  "show_notification": true
+}

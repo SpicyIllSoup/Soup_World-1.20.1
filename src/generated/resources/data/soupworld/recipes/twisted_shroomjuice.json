@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "soupworld:twisted_shroomfruit"
+    },
+    {
+      "item": "soupworld:twisted_shroomfruit"
+    },
+    {
+      "item": "soupworld:twisted_shroomfruit"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "result": {
+    "item": "soupworld:twisted_shroomjuice"
+  }
+}

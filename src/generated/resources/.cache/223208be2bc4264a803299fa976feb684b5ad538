@@ -1,7 +1,15 @@
-// 1.20.1	2026-12-12T18:37:05.7596176	Tags for minecraft:block mod id soupworld
-9bd584796883e4fc74a6c5657a448d209aee67bd data/minecraft/tags/blocks/mineable/axe.json
-5758ba4440cdeefff3b290429ed05d162d610682 data/minecraft/tags/blocks/mineable/hoe.json
-d3c91fc3ecd7b26c6ac2065a67f9f84b12c7dc8a data/minecraft/tags/blocks/mineable/pickaxe.json
+// 1.20.1	2026-12-14T00:10:44.0220557	Tags for minecraft:block mod id soupworld
+36c0da1700b1888703aa335f33d0a57060b1d3c6 data/minecraft/tags/blocks/buttons.json
+3b67d62a8562ea39dba8af753fc448df76b5b45f data/minecraft/tags/blocks/fences.json
+5697b8fbda063cfc1814cf160721d214b9ed8b35 data/minecraft/tags/blocks/fence_gates.json
+204966f81c356a53262fbf3cd3b4839b982e75a2 data/minecraft/tags/blocks/mineable/axe.json
+7b120dcdccc9d589ddb84ffba461c52dc4eee44a data/minecraft/tags/blocks/mineable/hoe.json
+1fe156193ce83ebbd89b6552376cc07cd8765d32 data/minecraft/tags/blocks/mineable/pickaxe.json
 cef224b08f39266df415003ed709296051986ea5 data/minecraft/tags/blocks/mineable/shovel.json
-d60d70e220b9a37e68f66a9f5695079263e6c0dd data/minecraft/tags/blocks/needs_diamond_tool.json
+bc4b510d6b2eeb218f41b01d99d80c83fabdcf63 data/minecraft/tags/blocks/needs_diamond_tool.json
+8452652180ad2aeab2029a113881bd1a9587399f data/minecraft/tags/blocks/pressure_plates.json
+e15fc7dcbaf81b6d80f573e52d3f853fa5fc1654 data/minecraft/tags/blocks/slabs.json
+54809ea197662d1485d4bc376fb7dc703a3c6e86 data/minecraft/tags/blocks/stairs.json
+7ee6b2a0891f8b26b201300242dea5d77cc93e30 data/minecraft/tags/blocks/walls.json
+6cc0732a8fe8cd3da5c64c539ccb14c8ebb4d652 data/minecraft/tags/blocks/wooden_fences.json
 96287a7284431c4fda7a93b565acfbb040f99ec5 data/soupworld/tags/blocks/nether_vegetation.json

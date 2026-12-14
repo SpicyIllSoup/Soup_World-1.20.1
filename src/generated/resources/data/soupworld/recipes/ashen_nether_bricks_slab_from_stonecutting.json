@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 2,
+  "ingredient": {
+    "item": "soupworld:ashen_nether_bricks"
+  },
+  "result": "soupworld:ashen_nether_bricks_slab"
+}

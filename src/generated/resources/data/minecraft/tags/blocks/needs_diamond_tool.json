@@ -3,7 +3,14 @@
     "soupworld:raw_ignite",
     "soupworld:ignite_block",
     "soupworld:ignite_tiles",
+    "soupworld:chiseled_ignite_tiles",
     "soupworld:ignite_pillar",
+    "soupworld:ignite_bars",
+    "soupworld:heated_ignite_block",
+    "soupworld:heated_ignite_tiles",
+    "soupworld:heated_ignite_bars",
+    "soupworld:heated_chiseled_ignite_tiles",
+    "soupworld:heated_ignite_pillar",
     "soupworld:glowing_obsidian"
   ]
 }

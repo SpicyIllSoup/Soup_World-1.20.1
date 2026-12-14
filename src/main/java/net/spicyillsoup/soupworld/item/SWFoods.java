@@ -9,6 +9,10 @@ public class SWFoods {
             .saturationMod(0.8F).meat().build();
     public static final FoodProperties SHROOMFRUIT = new FoodProperties.Builder().nutrition(2)
             .saturationMod(0.1F).fast().build();
+    public static final FoodProperties SHROOMJUICE = new FoodProperties.Builder().nutrition(4)
+            .saturationMod(0.2F).alwaysEat().fast().build();
     public static final FoodProperties TWISTED_SHROOMFRUIT = new FoodProperties.Builder().nutrition(2)
             .saturationMod(0.1F).fast().build();
+    public static final FoodProperties TWISTED_SHROOMJUICE = new FoodProperties.Builder().nutrition(4)
+            .saturationMod(0.2F).alwaysEat().fast().build();
 }

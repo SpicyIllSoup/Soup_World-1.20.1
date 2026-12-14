@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "soupworld:block/warped_root_thatch_slab"
+    },
+    "type=double": {
+      "model": "soupworld:block/warped_root_thatch"
+    },
+    "type=top": {
+      "model": "soupworld:block/warped_root_thatch_slab_top"
+    }
+  }
+}

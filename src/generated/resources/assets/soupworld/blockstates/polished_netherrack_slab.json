@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "soupworld:block/polished_netherrack_slab"
+    },
+    "type=double": {
+      "model": "soupworld:block/polished_netherrack"
+    },
+    "type=top": {
+      "model": "soupworld:block/polished_netherrack_slab_top"
+    }
+  }
+}

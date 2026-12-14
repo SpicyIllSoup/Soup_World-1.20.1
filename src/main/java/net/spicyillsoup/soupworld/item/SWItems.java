@@ -1,5 +1,8 @@
 package net.spicyillsoup.soupworld.item;
 
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.Item;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
@@ -7,6 +10,7 @@ import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import net.spicyillsoup.soupworld.SoupWorld;
 import net.spicyillsoup.soupworld.item.custom.AshenArrowItem;
+import net.spicyillsoup.soupworld.item.custom.DrinkableItem;
 import net.spicyillsoup.soupworld.item.custom.StriderBucket;
 import net.spicyillsoup.soupworld.item.custom.WitherBoneMeal;
 
@@ -45,6 +49,12 @@ public class SWItems
             ITEMS.register("wither_bone_meal", () -> new WitherBoneMeal(new Item.Properties()));
     public static final RegistryObject<Item> ASHEN_ARROW =
             ITEMS.register("ashen_arrow", () -> new AshenArrowItem(new Item.Properties()));
+    public static final RegistryObject<Item> SHROOMJUICE =
+            ITEMS.register("shroomjuice", () -> new DrinkableItem(new Item.Properties().food(SWFoods.SHROOMJUICE)
+                    .stacksTo(16)));
+    public static final RegistryObject<Item> TWISTED_SHROOMJUICE =
+            ITEMS.register("twisted_shroomjuice", () -> new DrinkableItem(new Item.Properties().food(SWFoods.TWISTED_SHROOMJUICE)
+                    .stacksTo(16)));
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);

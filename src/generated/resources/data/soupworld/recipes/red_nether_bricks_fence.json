@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": {
+      "item": "minecraft:red_nether_bricks"
+    },
+    "b": {
+      "item": "minecraft:nether_brick"
+    }
+  },
+  "pattern": [
+    "#b#",
+    "#b#"
+  ],
+  "result": {
+    "count": 6,
+    "item": "soupworld:crimson_nether_bricks_fence"
+  },
+  "show_notification": true
+}

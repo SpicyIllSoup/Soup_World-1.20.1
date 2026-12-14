@@ -3,6 +3,11 @@
     "soupworld:twisted_shroomlight",
     "soupworld:hollow_twisted_shroomlight",
     "soupworld:hollow_shroomlight",
-    "soupworld:charred_planks"
+    "soupworld:charred_planks",
+    "soupworld:charred_stairs",
+    "soupworld:charred_slab",
+    "soupworld:charred_fence",
+    "soupworld:charred_fence_gate",
+    "soupworld:charred_pressure_plate"
   ]
 }

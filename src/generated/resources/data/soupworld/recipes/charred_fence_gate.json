@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": {
+      "item": "minecraft:stick"
+    },
+    "r": {
+      "item": "soupworld:charred_planks"
+    }
+  },
+  "pattern": [
+    "#r#",
+    "#r#"
+  ],
+  "result": {
+    "item": "soupworld:charred_fence_gate"
+  },
+  "show_notification": true
+}

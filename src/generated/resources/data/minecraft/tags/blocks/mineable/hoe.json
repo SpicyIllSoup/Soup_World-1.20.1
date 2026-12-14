@@ -2,6 +2,10 @@
   "values": [
     "soupworld:umbral_wart_block",
     "soupworld:crimson_root_thatch",
+    "soupworld:crimson_root_thatch_stairs",
+    "soupworld:crimson_root_thatch_slab",
+    "soupworld:warped_root_thatch_stairs",
+    "soupworld:warped_root_thatch_slab",
     "soupworld:warped_root_thatch"
   ]
 }

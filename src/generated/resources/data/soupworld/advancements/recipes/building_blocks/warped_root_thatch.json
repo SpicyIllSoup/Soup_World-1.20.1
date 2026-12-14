@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "soupworld:warped_root_thatch"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_warped_roots": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:warped_roots"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_warped_roots",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "soupworld:warped_root_thatch"
+    ]
+  },
+  "sends_telemetry_event": false
+}

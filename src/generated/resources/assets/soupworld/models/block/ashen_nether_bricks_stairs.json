@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "soupworld:block/ashen_nether_bricks",
+    "side": "soupworld:block/ashen_nether_bricks",
+    "top": "soupworld:block/ashen_nether_bricks"
+  }
+}

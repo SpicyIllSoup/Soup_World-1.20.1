@@ -21,19 +21,32 @@ public class CreativeTab {
                         output.accept(SWItems.BLACK_ASH.get());
                         output.accept(SWItems.ASHEN_ARROW.get());
                         output.accept(SWblocks.BLACK_ASH_BLOCK.get());
+
                         output.accept(SWblocks.ASHEN_NETHER_BRICKS.get());
-                        output.accept(SWblocks.CHISELED_ASHEN_NETHER_BRICKS.get());
                         output.accept(SWblocks.CRACKED_ASHEN_NETHER_BRICKS.get());
+                        output.accept(SWblocks.ASHEN_NETHER_BRICKS_STAIRS.get());
+                        output.accept(SWblocks.ASHEN_NETHER_BRICKS_SLAB.get());
+                        output.accept(SWblocks.ASHEN_NETHER_BRICKS_WALL.get());
+                        output.accept(SWblocks.ASHEN_NETHER_BRICKS_FENCE.get());
+                        output.accept(SWblocks.CHISELED_ASHEN_NETHER_BRICKS.get());
 
                         output.accept(SWblocks.POLISHED_NETHERRACK.get());
+                        output.accept(SWblocks.POLISHED_NETHERRACK_STAIRS.get());
+                        output.accept(SWblocks.POLISHED_NETHERRACK_SLAB.get());
+                        output.accept(SWblocks.POLISHED_NETHERRACK_WALL.get());
                         output.accept(SWblocks.CHISELED_POLISHED_NETHERRACK.get());
 
-                        output.accept(SWblocks.CHISELED_CRIMSON_NETHER_BRICKS.get());
                         output.accept(SWblocks.CRACKED_CRIMSON_NETHER_BRICKS.get());
+                        output.accept(SWblocks.CRIMSON_NETHER_BRICKS_FENCE.get());
+                        output.accept(SWblocks.CHISELED_CRIMSON_NETHER_BRICKS.get());
 
                         output.accept(SWblocks.WARPED_NETHER_BRICKS.get());
-                        output.accept(SWblocks.CHISELED_WARPED_NETHER_BRICKS.get());
                         output.accept(SWblocks.CRACKED_WARPED_NETHER_BRICKS.get());
+                        output.accept(SWblocks.WARPED_NETHER_BRICKS_STAIRS.get());
+                        output.accept(SWblocks.WARPED_NETHER_BRICKS_SLAB.get());
+                        output.accept(SWblocks.WARPED_NETHER_BRICKS_WALL.get());
+                        output.accept(SWblocks.WARPED_NETHER_BRICKS_FENCE.get());
+                        output.accept(SWblocks.CHISELED_WARPED_NETHER_BRICKS.get());
 
                         output.accept(SWblocks.POLISHED_GLOWSTONE.get());
                         output.accept(SWblocks.CHISELED_POLISHED_GLOWSTONE.get());
@@ -41,7 +54,12 @@ public class CreativeTab {
                         output.accept(SWblocks.BOOMSTONE.get());
 
                         output.accept(SWblocks.CRIMSON_ROOT_THATCH.get());
+                        output.accept(SWblocks.CRIMSON_ROOT_THATCH_STAIRS.get());
+                        output.accept(SWblocks.CRIMSON_ROOT_THATCH_SLAB.get());
+
                         output.accept(SWblocks.WARPED_ROOT_THATCH.get());
+                        output.accept(SWblocks.WARPED_ROOT_THATCH_STAIRS.get());
+                        output.accept(SWblocks.WARPED_ROOT_THATCH_SLAB.get());
 
                         //output.accept(SWblocks.UMBRAL_WART_BLOCK.get());
                         //output.accept(SWblocks.UMBRAL_NYLIUM.get());
@@ -52,18 +70,28 @@ public class CreativeTab {
                         output.accept(SWblocks.HOLLOW_SHROOMLIGHT.get());
                         output.accept(SWblocks.SHROOMLAMP.get());
                         output.accept(SWItems.SHROOMFRUIT.get());
+                        output.accept(SWItems.SHROOMJUICE.get());
 
                         output.accept(SWblocks.TWISTED_SHROOMLIGHT.get());
                         output.accept(SWblocks.HOLLOW_TWISTED_SHROOMLIGHT.get());
                         output.accept(SWblocks.TWISTED_SHROOMLAMP.get());
                         output.accept(SWItems.TWISTED_SHROOMFRUIT.get());
+                        output.accept(SWItems.TWISTED_SHROOMJUICE.get());
 
                         output.accept(SWblocks.RAW_IGNITE.get());
                         output.accept(SWItems.IGNITE_INGOT.get());
                         output.accept(SWItems.IGNITE_NUGGET.get());
                         output.accept(SWblocks.IGNITE_BLOCK.get());
+                        output.accept(SWblocks.IGNITE_BARS.get());
                         output.accept(SWblocks.IGNITE_PILLAR.get());
                         output.accept(SWblocks.IGNITE_TILES.get());
+                        output.accept(SWblocks.CHISELED_IGNITE_TILES.get());
+
+                        output.accept(SWblocks.HEATED_IGNITE_BLOCK.get());
+                        output.accept(SWblocks.HEATED_IGNITE_BARS.get());
+                        output.accept(SWblocks.HEATED_IGNITE_PILLAR.get());
+                        output.accept(SWblocks.HEATED_IGNITE_TILES.get());
+                        output.accept(SWblocks.HEATED_CHISELED_IGNITE_TILES.get());
 
                         output.accept(SWblocks.GLOWING_OBSIDIAN.get());
 
@@ -83,6 +111,12 @@ public class CreativeTab {
                         output.accept(SWblocks.WITHER_BONE_BLOCK.get());
 
                         output.accept(SWblocks.CHARRED_PLANKS.get());
+                        output.accept(SWblocks.CHARRED_STAIRS.get());
+                        output.accept(SWblocks.CHARRED_SLAB.get());
+                        output.accept(SWblocks.CHARRED_FENCE.get());
+                        output.accept(SWblocks.CHARRED_FENCE_GATE.get());
+                        output.accept(SWblocks.CHARRED_BUTTON.get());
+                        output.accept(SWblocks.CHARRED_PRESSURE_PLATE.get());
 
                         output.accept(SWblocks.WORLD_CHEST.get());
                     }))
