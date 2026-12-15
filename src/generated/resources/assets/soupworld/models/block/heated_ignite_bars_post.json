@@ -2,7 +2,7 @@
   "parent": "minecraft:block/template_glass_pane_post",
   "render_type": "minecraft:cutout_mipped",
   "textures": {
-    "edge": "soupworld:block/heated_ignite_bars",
+    "edge": "soupworld:block/heated_ignite_bars_edge",
     "pane": "soupworld:block/heated_ignite_bars"
   }
 }

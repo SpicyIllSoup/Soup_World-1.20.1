@@ -445,6 +445,13 @@ public class SWRecipeProvider extends RecipeProvider {
                 .unlockedBy("has_wither_bone_block", has(SWblocks.WITHER_BONE_BLOCK.get()))
                 .save(c, id("wither_bone_meal_from_block"));
 
+        ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, SWItems.GALLOPEDE_SHELL_HELMET.get())
+                .pattern("###")
+                .pattern("# #")
+                .define('#', SWItems.GALLOPEDE_SHELL.get())
+                .unlockedBy("has_gallopede_shell", has(SWItems.GALLOPEDE_SHELL.get()))
+                .save(c, id("gallopede_shell_helmet"));
+
         ShapedRecipeBuilder.shaped(RecipeCategory.DECORATIONS, SWblocks.WORLD_CHEST.get())
                 .pattern("###")
                 .pattern("#e#")

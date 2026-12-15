@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "type=bottom,waterlogged=false": {
+      "model": "soupworld:block/blackstone_fumarole"
+    },
+    "type=bottom,waterlogged=true": {
+      "model": "soupworld:block/blackstone_fumarole"
+    },
+    "type=double,waterlogged=false": {
+      "model": "soupworld:block/blackstone_fumarole"
+    },
+    "type=double,waterlogged=true": {
+      "model": "soupworld:block/blackstone_fumarole"
+    },
+    "type=top,waterlogged=false": {
+      "model": "soupworld:block/blackstone_fumarole"
+    },
+    "type=top,waterlogged=true": {
+      "model": "soupworld:block/blackstone_fumarole"
+    }
+  }
+}

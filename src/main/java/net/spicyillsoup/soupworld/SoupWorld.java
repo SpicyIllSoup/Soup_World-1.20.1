@@ -6,10 +6,13 @@ import net.minecraft.core.dispenser.AbstractProjectileDispenseBehavior;
 import net.minecraft.world.entity.projectile.AbstractArrow;
 import net.minecraft.world.entity.projectile.Projectile;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.alchemy.Potions;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.DispenserBlock;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.common.MinecraftForge;
+import net.minecraftforge.common.brewing.BrewingRecipeRegistry;
 import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
 import net.minecraftforge.event.server.ServerStartingEvent;
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -21,9 +24,11 @@ import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.spicyillsoup.soupworld.block.SWblocks;
 import net.spicyillsoup.soupworld.block.custom.ModBlockEntities;
+import net.spicyillsoup.soupworld.effect.SWEffects;
 import net.spicyillsoup.soupworld.entity.AshenArrow;
 import net.spicyillsoup.soupworld.entity.ModEntities;
 import net.spicyillsoup.soupworld.item.CreativeTab;
+import net.spicyillsoup.soupworld.item.PotionBrewingRecipe;
 import net.spicyillsoup.soupworld.item.SWItems;
 import org.slf4j.Logger;
 import com.teamabnormals.blueprint.core.util.registry.RegistryHelper;
@@ -54,6 +59,7 @@ public class SoupWorld
         SWItems.register(modEventBus);
         ModBlockEntities.register(modEventBus);
         ModEntities.register(modEventBus);
+        SWEffects.register(modEventBus);
 
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
@@ -78,6 +84,8 @@ public class SoupWorld
                 return arrow;
             }
         });
+        BrewingRecipeRegistry.addRecipe(new PotionBrewingRecipe(Potions.AWKWARD, SWItems.WARPED_SPORES.get(), SWEffects.INFESTED_POTION.get()));
+        BrewingRecipeRegistry.addRecipe(new PotionBrewingRecipe(SWEffects.INFESTED_POTION.get(), Items.REDSTONE, SWEffects.LONG_INFESTED_POTION.get()));
     }
 
     // Add the example block item to the building blocks tab

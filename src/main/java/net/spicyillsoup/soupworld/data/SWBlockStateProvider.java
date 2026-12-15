@@ -7,6 +7,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.properties.Half;
+import net.minecraft.world.level.block.state.properties.SlabType;
 import net.minecraft.world.level.block.state.properties.StairsShape;
 import net.minecraftforge.client.model.generators.BlockModelBuilder;
 import net.minecraftforge.client.model.generators.ConfiguredModel;
@@ -83,6 +84,19 @@ public class SWBlockStateProvider extends BlueprintBlockStateProvider {
         buttonBlock(((ButtonBlock) SWblocks.CHARRED_BUTTON.get()), blockTexture(SWblocks.CHARRED_PLANKS.get()));
         pressurePlate(SWblocks.CHARRED_PRESSURE_PLATE, blockTexture(SWblocks.CHARRED_PLANKS.get()));
 
+        fumarole(SWblocks.NETHERRACK_FUMAROLE,
+                mcLoc("block/netherrack"),
+                mcLoc("block/netherrack"),
+                modLoc("block/netherrack_fumarole"));
+        fumarole(SWblocks.BLACKSTONE_FUMAROLE,
+                mcLoc("block/blackstone"),
+                mcLoc("block/blackstone"),
+                modLoc("block/blackstone_fumarole"));
+        fumarole(SWblocks.BASALT_FUMAROLE,
+                mcLoc("block/basalt_side"),
+                mcLoc("block/basalt_top"),
+                modLoc("block/basalt_fumarole"));
+
         simpleBlockWithItem(SWblocks.IGNITE_PILLAR.get(),
                 models().cubeColumn("ignite_pillar", modLoc("block/ignite_pillar"), modLoc("block/ignite_pillar_top")));
         simpleBlockWithItem(SWblocks.HEATED_IGNITE_PILLAR.get(),
@@ -123,6 +137,23 @@ public class SWBlockStateProvider extends BlueprintBlockStateProvider {
         slabBlock((SlabBlock) slab.get(), modLoc("block/" + fullBlock.getId().getPath()), texture);
         simpleBlockItem(slab.get(), unchecked(modLoc("block/" + slab.getId().getPath())));
     }
+    private void fumarole(
+            RegistryObject<Block> slab,
+            ResourceLocation bottomTexture,
+            ResourceLocation topTexture,
+            ResourceLocation sideTexture) {
+
+        ModelFile model = models().slab(
+                slab.getId().getPath(),
+                bottomTexture,
+                topTexture,
+                sideTexture);
+
+        getVariantBuilder(slab.get())
+                .forAllStates(state -> ConfiguredModel.builder().modelFile(model).build());
+
+        simpleBlockItem(slab.get(), unchecked(modLoc("block/" + slab.getId().getPath())));
+    }
 
     private void wall(RegistryObject<Block> block, ResourceLocation texture) {
         wallBlock((WallBlock) block.get(), texture);
@@ -156,12 +187,12 @@ public class SWBlockStateProvider extends BlueprintBlockStateProvider {
 
     private void bars(RegistryObject<Block> block) {
         String name = block.getId().getPath();
-        ResourceLocation texture = modLoc("block/" + name);
-        paneBlockWithRenderType((IronBarsBlock) block.get(), texture, texture, "cutout_mipped");
-        itemModels().withExistingParent(name, mcLoc("item/generated")).texture("layer0", texture);
+        ResourceLocation pane = modLoc("block/" + name);
+        ResourceLocation edge = modLoc("block/" + name + "_edge");
+        paneBlockWithRenderType((IronBarsBlock) block.get(), pane, edge, "cutout_mipped");
+        itemModels().withExistingParent(name, mcLoc("item/generated")).texture("layer0", pane);
     }
 
-    /** Camino: bloque de 15/16 de alto con tapa, lado y base propias. */
     private void nyliumPath(RegistryObject<Block> block, String name) {
         BlockModelBuilder model = models().getBuilder(name)
                 .parent(unchecked(mcLoc("block/block")))

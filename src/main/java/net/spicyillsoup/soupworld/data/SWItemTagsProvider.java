@@ -4,10 +4,10 @@ import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.TagsProvider;
 import net.minecraft.tags.ItemTags;
-import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraftforge.common.data.ExistingFileHelper;
 import net.minecraft.data.tags.ItemTagsProvider;
+import net.spicyillsoup.soupworld.ModTags;
 import net.spicyillsoup.soupworld.SoupWorld;
 import net.spicyillsoup.soupworld.item.SWItems;
 import javax.annotation.Nullable;
@@ -24,7 +24,10 @@ public class SWItemTagsProvider extends ItemTagsProvider {
 
     @Override
     protected void addTags(HolderLookup.Provider provider) {
-        // Permite que el arco y la ballesta usen la flecha
         tag(ItemTags.ARROWS).add(SWItems.ASHEN_ARROW.get());
+
+        tag(ModTags.SHROOMJUICE).add(SWItems.SHROOMJUICE.get());
+
+        tag(ItemTags.TRIMMABLE_ARMOR).add(SWItems.GALLOPEDE_SHELL_HELMET.get());
     }
 }

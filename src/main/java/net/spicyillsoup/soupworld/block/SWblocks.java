@@ -14,10 +14,11 @@ import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import net.spicyillsoup.soupworld.SoupWorld;
-import net.spicyillsoup.soupworld.block.custom.Boomstone;
-import net.spicyillsoup.soupworld.block.custom.GlowingObsidian;
-import net.spicyillsoup.soupworld.block.custom.NyliumPath;
-import net.spicyillsoup.soupworld.block.custom.WorldChestBlock;
+import net.spicyillsoup.soupworld.block.custom.*;
+import net.spicyillsoup.soupworld.block.heat.HeatableBarsBlock;
+import net.spicyillsoup.soupworld.block.heat.HeatableBlock;
+import net.spicyillsoup.soupworld.block.heat.HeatedBarsBlock;
+import net.spicyillsoup.soupworld.block.heat.HeatedBlock;
 import net.spicyillsoup.soupworld.client.WorldChestItemRenderer;
 import net.spicyillsoup.soupworld.item.SWItems;
 
@@ -96,7 +97,7 @@ public class SWblocks
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.CRIMSON_NYLIUM)));
 
     public static final RegistryObject<Block> TWISTED_SHROOMLIGHT = HELPER.createBlock("twisted_shroomlight",
-            () -> new Block(BlockBehaviour.Properties.copy(Blocks.SHROOMLIGHT).lightLevel(state -> 10)));
+            () -> new Block(BlockBehaviour.Properties.copy(Blocks.SHROOMLIGHT).lightLevel(state -> 7)));
     public static final RegistryObject<Block> HOLLOW_TWISTED_SHROOMLIGHT = HELPER.createBlock("hollow_twisted_shroomlight",
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.SHROOMLIGHT).lightLevel(state -> 3)));
     public static final RegistryObject<Block> HOLLOW_SHROOMLIGHT = HELPER.createBlock("hollow_shroomlight",
@@ -108,32 +109,32 @@ public class SWblocks
             () -> new RedstoneLampBlock(BlockBehaviour.Properties.copy(Blocks.REDSTONE_LAMP).lightLevel(state ->10)));
 
     public static final RegistryObject<Block> RAW_IGNITE = HELPER.createBlock("raw_ignite",
-            () -> new Block(BlockBehaviour.Properties.copy(Blocks.ANCIENT_DEBRIS).destroyTime(10.0F)));
+            () -> new HeatableBlock(BlockBehaviour.Properties.copy(Blocks.ANCIENT_DEBRIS).destroyTime(10.0F), ()->SWblocks.HEATED_RAW_IGNITE.get()));
     public static final RegistryObject<Block> IGNITE_BLOCK = HELPER.createBlock("ignite_block",
-            () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHERITE_BLOCK).destroyTime(10.0F)));
+            () -> new HeatableBlock(BlockBehaviour.Properties.copy(Blocks.NETHERITE_BLOCK).destroyTime(10.0F), ()->SWblocks.HEATED_IGNITE_BLOCK.get()));
     public static final RegistryObject<Block> IGNITE_PILLAR = HELPER.createBlock("ignite_pillar",
-            () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHERITE_BLOCK).destroyTime(10.0F)));
+            () -> new HeatableBlock(BlockBehaviour.Properties.copy(Blocks.NETHERITE_BLOCK).destroyTime(10.0F), ()->SWblocks.HEATED_IGNITE_PILLAR.get()));
     public static final RegistryObject<Block> IGNITE_TILES = HELPER.createBlock("ignite_tiles",
-            () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHERITE_BLOCK).destroyTime(10.0F)));
+            () -> new HeatableBlock(BlockBehaviour.Properties.copy(Blocks.NETHERITE_BLOCK).destroyTime(10.0F), ()->SWblocks.HEATED_IGNITE_TILES.get()));
     public static final RegistryObject<Block> CHISELED_IGNITE_TILES = HELPER.createBlock("chiseled_ignite_tiles",
-            () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHERITE_BLOCK).destroyTime(10.0F)));
+            () -> new HeatableBlock(BlockBehaviour.Properties.copy(Blocks.NETHERITE_BLOCK).destroyTime(10.0F), ()->SWblocks.HEATED_CHISELED_IGNITE_TILES.get()));
     public static final RegistryObject<Block> IGNITE_BARS = HELPER.createBlock("ignite_bars",
-            () -> new IronBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.NETHERITE_BLOCK)
-                    .destroyTime(10.0F)));
+            () -> new HeatableBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.NETHERITE_BLOCK)
+                    .destroyTime(10.0F), ()->SWblocks.HEATED_IGNITE_BARS.get()));
 
     public static final RegistryObject<Block> HEATED_RAW_IGNITE = HELPER.createBlock("heated_raw_ignite",
-            () -> new Block(BlockBehaviour.Properties.copy(Blocks.ANCIENT_DEBRIS).destroyTime(10.0F).lightLevel(state->1)));
+            () -> new HeatedBlock(BlockBehaviour.Properties.copy(Blocks.ANCIENT_DEBRIS).destroyTime(10.0F).lightLevel(state->3), ()->SWblocks.RAW_IGNITE.get()));
     public static final RegistryObject<Block> HEATED_IGNITE_BLOCK = HELPER.createBlock("heated_ignite_block",
-            () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHERITE_BLOCK).destroyTime(10.0F).lightLevel(state->1)));
+            () -> new HeatedBlock(BlockBehaviour.Properties.copy(Blocks.NETHERITE_BLOCK).destroyTime(10.0F).lightLevel(state->3), ()->SWblocks.IGNITE_BLOCK.get()));
     public static final RegistryObject<Block> HEATED_IGNITE_PILLAR = HELPER.createBlock("heated_ignite_pillar",
-            () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHERITE_BLOCK).destroyTime(10.0F).lightLevel(state->1)));
+            () -> new HeatedBlock(BlockBehaviour.Properties.copy(Blocks.NETHERITE_BLOCK).destroyTime(10.0F).lightLevel(state->3), ()->SWblocks.IGNITE_PILLAR.get()));
     public static final RegistryObject<Block> HEATED_IGNITE_TILES = HELPER.createBlock("heated_ignite_tiles",
-            () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHERITE_BLOCK).destroyTime(10.0F).lightLevel(state->1)));
+            () -> new HeatedBlock(BlockBehaviour.Properties.copy(Blocks.NETHERITE_BLOCK).destroyTime(10.0F).lightLevel(state->3), ()->SWblocks.IGNITE_TILES.get()));
     public static final RegistryObject<Block> HEATED_CHISELED_IGNITE_TILES = HELPER.createBlock("heated_chiseled_ignite_tiles",
-            () -> new Block(BlockBehaviour.Properties.copy(Blocks.NETHERITE_BLOCK).destroyTime(10.0F).lightLevel(state->1)));
+            () -> new HeatedBlock(BlockBehaviour.Properties.copy(Blocks.NETHERITE_BLOCK).destroyTime(10.0F).lightLevel(state->3), ()->SWblocks.CHISELED_IGNITE_TILES.get()));
     public static final RegistryObject<Block> HEATED_IGNITE_BARS = HELPER.createBlock("heated_ignite_bars",
-            () -> new IronBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.NETHERITE_BLOCK)
-                    .destroyTime(10.0F).lightLevel(state->1)));
+            () -> new HeatedBarsBlock(BlockBehaviour.Properties.copy(Blocks.IRON_BARS).sound(SoundType.NETHERITE_BLOCK)
+                    .destroyTime(10.0F).lightLevel(state->3), ()->SWblocks.IGNITE_BARS.get()));
 
     public static final RegistryObject<Block> GLOWING_OBSIDIAN = HELPER.createBlock("glowing_obsidian",
             () -> new GlowingObsidian(BlockBehaviour.Properties.copy(Blocks.OBSIDIAN).lightLevel(state -> 5)));
@@ -186,6 +187,13 @@ public class SWblocks
             () -> new ThatchSlabBlock(BlockBehaviour.Properties.copy(Blocks.HAY_BLOCK)));
     public static final RegistryObject<Block> WARPED_ROOT_THATCH_STAIRS = HELPER.createBlock("warped_root_thatch_stairs",
             () -> new ThatchStairBlock(SWblocks.WARPED_ROOT_THATCH.get().defaultBlockState(), BlockBehaviour.Properties.copy(Blocks.HAY_BLOCK)));
+
+    public static final RegistryObject<Block> BASALT_FUMAROLE = HELPER.createBlock("basalt_fumarole",
+            () -> new FumaroleBlock(BlockBehaviour.Properties.copy(Blocks.BASALT)));
+    public static final RegistryObject<Block> BLACKSTONE_FUMAROLE = HELPER.createBlock("blackstone_fumarole",
+            () -> new FumaroleBlock(BlockBehaviour.Properties.copy(Blocks.BLACKSTONE)));
+    public static final RegistryObject<Block> NETHERRACK_FUMAROLE = HELPER.createBlock("netherrack_fumarole",
+            () -> new FumaroleBlock(BlockBehaviour.Properties.copy(Blocks.NETHERRACK)));
 
     public static void register(IEventBus eventBus) {
         BLOCKS.register(eventBus);

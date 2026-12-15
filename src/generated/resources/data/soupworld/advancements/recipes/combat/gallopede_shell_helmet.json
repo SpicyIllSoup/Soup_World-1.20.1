@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_gallopede_shell": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "soupworld:gallopede_shell"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "soupworld:gallopede_shell_helmet"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_gallopede_shell",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "soupworld:gallopede_shell_helmet"
+    ]
+  },
+  "sends_telemetry_event": false
+}

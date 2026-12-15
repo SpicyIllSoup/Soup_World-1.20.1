@@ -76,6 +76,9 @@ public class SWSpanishLanguageProvider extends LanguageProvider {
         addBlock(SWblocks.WARPED_ROOT_THATCH, "Paja de raíces distorsionadas");
         addBlock(SWblocks.WARPED_ROOT_THATCH_STAIRS, "Escaleras de paja de raíces distorsionadas");
         addBlock(SWblocks.WARPED_ROOT_THATCH_SLAB, "Losa de paja de raíces distorsionadas");
+        addBlock(SWblocks.BASALT_FUMAROLE, "Fumarola de basalto");
+        addBlock(SWblocks.BLACKSTONE_FUMAROLE, "Fumarola de piedra negra");
+        addBlock(SWblocks.NETHERRACK_FUMAROLE, "Fumarola de netherrack");
 
         addItem(SWItems.BLACK_ASH, "Ceniza negra");
         addItem(SWItems.IGNITE_INGOT, "Lingote de ignitio");
@@ -88,6 +91,7 @@ public class SWSpanishLanguageProvider extends LanguageProvider {
         addItem(SWItems.TWISTED_SHROOMFRUIT, "Frutongo distorsionado");
         addItem(SWItems.TWISTED_SHROOMJUICE, "Jugo de frutongo distorsionado");
         addItem(SWItems.GALLOPEDE_SHELL, "Caparazón de gallopede");
+        addItem(SWItems.GALLOPEDE_SHELL_HELMET, "Casco de caparazón de gallopede");
         addItem(SWItems.HOGLIN_TUSK, "Colmillo de hoglin");
         addItem(SWItems.WARPED_WART, "Verruga distorsionada");
         addItem(SWItems.WARPED_SPORES, "Esporas distorsionadas");
@@ -95,7 +99,14 @@ public class SWSpanishLanguageProvider extends LanguageProvider {
         addItem(SWItems.WITHER_BONE_MEAL, "Hueso molido de wither");
         addItem(SWItems.ASHEN_ARROW, "Flecha en cenizas");
 
+        add("effect.soupworld.infested", "Infestado");
+        add("item.minecraft.potion.effect.infested", "Poción de infestado");
+        add("item.minecraft.splash_potion.effect.infested", "Poción arrojadiza de infestado");
+        add("item.minecraft.lingering_potion.effect.infested", "Poción persistente de infestado");
+        add("item.minecraft.tipped_arrow.effect.infested", "Flecha de infestado");
+
         add("container.soupworld.world_chest", "Cofre mundial");
+
         add("creativetab.mod_tab", "Soup's World");
     }
 }

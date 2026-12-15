@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "minecraft:block/netherrack",
+    "side": "minecraft:block/netherrack",
+    "top": "soupworld:block/netherrack_fumarole"
+  }
+}

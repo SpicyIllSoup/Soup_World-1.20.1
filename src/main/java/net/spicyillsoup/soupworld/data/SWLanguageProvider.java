@@ -76,6 +76,9 @@ public class SWLanguageProvider extends LanguageProvider {
         addBlock(SWblocks.WARPED_ROOT_THATCH, "Warped Root Thatch");
         addBlock(SWblocks.WARPED_ROOT_THATCH_STAIRS, "Warped Root Thatch Stairs");
         addBlock(SWblocks.WARPED_ROOT_THATCH_SLAB, "Warped Root Thatch Slab");
+        addBlock(SWblocks.BASALT_FUMAROLE, "Basalt Fumarole");
+        addBlock(SWblocks.BLACKSTONE_FUMAROLE, "Blackstone Fumarole");
+        addBlock(SWblocks.NETHERRACK_FUMAROLE, "Netherrack Fumarole");
 
         addItem(SWItems.BLACK_ASH, "Black Ash");
         addItem(SWItems.IGNITE_INGOT, "Ignite Ingot");
@@ -88,6 +91,7 @@ public class SWLanguageProvider extends LanguageProvider {
         addItem(SWItems.TWISTED_SHROOMFRUIT, "Twisted Shroomfruit");
         addItem(SWItems.TWISTED_SHROOMJUICE, "Twisted Shroomjuice");
         addItem(SWItems.GALLOPEDE_SHELL, "Gallopede Shell");
+        addItem(SWItems.GALLOPEDE_SHELL_HELMET, "Gallopede Shell Helmet");
         addItem(SWItems.HOGLIN_TUSK, "Hoglin Tusk");
         addItem(SWItems.WARPED_WART, "Warped Wart");
         addItem(SWItems.WARPED_SPORES, "Warped Spores");
@@ -95,7 +99,14 @@ public class SWLanguageProvider extends LanguageProvider {
         addItem(SWItems.WITHER_BONE_MEAL, "Wither Bone Meal");
         addItem(SWItems.ASHEN_ARROW, "Ashen Arrow");
 
+        add("effect.soupworld.infested", "Infested");
+        add("item.minecraft.potion.effect.infested", "Potion of Infested");
+        add("item.minecraft.splash_potion.effect.infested", "Splash Potion of Infested");
+        add("item.minecraft.lingering_potion.effect.infested", "Lingering Potion of Infested");
+        add("item.minecraft.tipped_arrow.effect.infested", "Arrow of Infested");
+
         add("container.soupworld.world_chest", "World Chest");
+
         add("creativetab.mod_tab", "Soup's World");
     }
 }

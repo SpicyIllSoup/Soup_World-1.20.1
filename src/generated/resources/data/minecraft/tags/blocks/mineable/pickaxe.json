@@ -43,6 +43,9 @@
     "soupworld:shroomlamp",
     "soupworld:twisted_shroomlamp",
     "soupworld:wither_bone_block",
+    "soupworld:blackstone_fumarole",
+    "soupworld:basalt_fumarole",
+    "soupworld:netherrack_fumarole",
     "soupworld:world_chest"
   ]
 }

@@ -15,7 +15,7 @@ public class CreativeTab {
             DeferredRegister.create(Registries.CREATIVE_MODE_TAB, SoupWorld.MOD_ID);
 
     public static final RegistryObject<CreativeModeTab> MOD_TAB = CREATIVE_MOD_TABS.register("mod_tab",
-            ()-> CreativeModeTab.builder().icon(()-> new ItemStack(SWblocks.UMBRAL_NYLIUM.get()))
+            ()-> CreativeModeTab.builder().icon(()-> new ItemStack(SWblocks.BOOMSTONE.get()))
                     .title(Component.translatable("creativetab.mod_tab"))
                     .displayItems(((itemDisplayParameters, output) -> {
                         output.accept(SWItems.BLACK_ASH.get());
@@ -87,6 +87,7 @@ public class CreativeTab {
                         output.accept(SWblocks.IGNITE_TILES.get());
                         output.accept(SWblocks.CHISELED_IGNITE_TILES.get());
 
+                        output.accept(SWblocks.HEATED_RAW_IGNITE.get());
                         output.accept(SWblocks.HEATED_IGNITE_BLOCK.get());
                         output.accept(SWblocks.HEATED_IGNITE_BARS.get());
                         output.accept(SWblocks.HEATED_IGNITE_PILLAR.get());
@@ -102,6 +103,7 @@ public class CreativeTab {
                         output.accept(SWItems.HOGLIN_TUSK.get());
 
                         output.accept(SWItems.GALLOPEDE_SHELL.get());
+                        output.accept(SWItems.GALLOPEDE_SHELL_HELMET.get());
 
                         output.accept(SWItems.WARPED_WART.get());
                         output.accept(SWItems.WARPED_SPORES.get());
@@ -119,6 +121,10 @@ public class CreativeTab {
                         output.accept(SWblocks.CHARRED_PRESSURE_PLATE.get());
 
                         output.accept(SWblocks.WORLD_CHEST.get());
+
+                        output.accept(SWblocks.BASALT_FUMAROLE.get());
+                        output.accept(SWblocks.BLACKSTONE_FUMAROLE.get());
+                        output.accept(SWblocks.NETHERRACK_FUMAROLE.get());
                     }))
                     .build());
     public static void register (IEventBus eventBus)

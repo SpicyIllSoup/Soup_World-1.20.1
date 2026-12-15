@@ -66,6 +66,9 @@ public class SWBlockTagsProvider extends BlockTagsProvider {
                 SWblocks.SHROOMLAMP.get(),
                 SWblocks.TWISTED_SHROOMLAMP.get(),
                 SWblocks.WITHER_BONE_BLOCK.get(),
+                SWblocks.BLACKSTONE_FUMAROLE.get(),
+                SWblocks.BASALT_FUMAROLE.get(),
+                SWblocks.NETHERRACK_FUMAROLE.get(),
                 SWblocks.WORLD_CHEST.get());
 
         tag(BlockTags.FENCES).add(
@@ -90,6 +93,9 @@ public class SWBlockTagsProvider extends BlockTagsProvider {
                 SWblocks.CHARRED_SLAB.get(),
                 SWblocks.CRIMSON_ROOT_THATCH_SLAB.get(),
                 SWblocks.WARPED_ROOT_THATCH_SLAB.get(),
+                SWblocks.BASALT_FUMAROLE.get(),
+                SWblocks.BLACKSTONE_FUMAROLE.get(),
+                SWblocks.NETHERRACK_FUMAROLE.get(),
                 SWblocks.POLISHED_NETHERRACK_SLAB.get());
 
         tag(BlockTags.STAIRS).add(
@@ -147,5 +153,9 @@ public class SWBlockTagsProvider extends BlockTagsProvider {
                 Blocks.CRIMSON_FUNGUS, Blocks.WARPED_FUNGUS,
                 Blocks.WEEPING_VINES, Blocks.WEEPING_VINES_PLANT,
                 Blocks.TWISTING_VINES, Blocks.TWISTING_VINES_PLANT);
+
+        tag(ModTags.HEAT_SOURCES).add(
+                Blocks.MAGMA_BLOCK,
+                Blocks.LAVA);
     }
 }
