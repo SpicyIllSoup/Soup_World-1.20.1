@@ -14,7 +14,7 @@ import net.minecraft.world.level.block.entity.ContainerOpenersCounter;
 import net.minecraft.world.level.block.entity.LidBlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import net.spicyillsoup.soupworld.block.SWBlocks;
-import net.spicyillsoup.soupworld.block.custom.ModBlockEntities;
+import net.spicyillsoup.soupworld.block.custom.SWBlockEntities;
 import net.spicyillsoup.soupworld.world.WorldChestContainer;
 import net.spicyillsoup.soupworld.world.WorldChestData;
 
@@ -48,7 +48,7 @@ public class WorldChestBlockEntity extends BlockEntity implements LidBlockEntity
     };
 
     public WorldChestBlockEntity(BlockPos pos, BlockState state) {
-        super(ModBlockEntities.WORLD_CHEST.get(), pos, state);
+        super(SWBlockEntities.WORLD_CHEST.get(), pos, state);
     }
 
     public static void lidAnimateTick(Level level, BlockPos pos, BlockState state, WorldChestBlockEntity entity) {

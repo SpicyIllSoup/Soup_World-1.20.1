@@ -13,11 +13,11 @@ public class AshenArrow extends AbstractArrow {
     }
 
     public AshenArrow(Level level, LivingEntity shooter) {
-        super(ModEntities.ASHEN_ARROW.get(), shooter, level);
+        super(SWEntities.ASHEN_ARROW.get(), shooter, level);
     }
 
     public AshenArrow(Level level, double x, double y, double z) {
-        super(ModEntities.ASHEN_ARROW.get(), x, y, z, level);
+        super(SWEntities.ASHEN_ARROW.get(), x, y, z, level);
     }
 
     @Override

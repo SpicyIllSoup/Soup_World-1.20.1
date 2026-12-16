@@ -9,7 +9,7 @@ import net.spicyillsoup.soupworld.SoupWorld;
 import net.spicyillsoup.soupworld.block.SWBlocks;
 import net.spicyillsoup.soupworld.entity.WorldChestBlockEntity;
 
-public class ModBlockEntities {
+public class SWBlockEntities {
     public static final DeferredRegister<BlockEntityType<?>> BLOCK_ENTITIES =
             DeferredRegister.create(ForgeRegistries.BLOCK_ENTITY_TYPES, SoupWorld.MOD_ID);
 

@@ -14,15 +14,15 @@ import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import net.spicyillsoup.soupworld.SoupWorld;
 import net.spicyillsoup.soupworld.block.SWBlocks;
-import net.spicyillsoup.soupworld.block.custom.ModBlockEntities;
-import net.spicyillsoup.soupworld.entity.ModEntities;
+import net.spicyillsoup.soupworld.block.custom.SWBlockEntities;
+import net.spicyillsoup.soupworld.entity.SWEntities;
 
 @Mod.EventBusSubscriber(modid = SoupWorld.MOD_ID, bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
 public class ClientSetup {
     @SubscribeEvent
     public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
-        event.registerBlockEntityRenderer(ModBlockEntities.WORLD_CHEST.get(), WorldChestRenderer::new);
-        event.registerEntityRenderer(ModEntities.ASHEN_ARROW.get(), AshenArrowRenderer::new);
+        event.registerBlockEntityRenderer(SWBlockEntities.WORLD_CHEST.get(), WorldChestRenderer::new);
+        event.registerEntityRenderer(SWEntities.ASHEN_ARROW.get(), AshenArrowRenderer::new);
     }
     @SuppressWarnings({"unchecked", "rawtypes"})
     @SubscribeEvent

@@ -306,9 +306,7 @@ public class SWBlockStateProvider extends BlueprintBlockStateProvider {
     private void hangingWart(RegistryObject<Block> block) {
         ModelFile[] stages = new ModelFile[3];
         for (int i = 0; i < 3; i++) {
-            BlockModelBuilder model = models().crop("warped_wart_stage" + i, modLoc("block/warped_wart_stage" + i));
-            model.renderType("minecraft:cutout");
-            stages[i] = model;
+            stages[i] = hangingCrop("warped_wart_stage" + i, modLoc("block/warped_wart_stage" + i));
         }
         getVariantBuilder(block.get()).forAllStates(state -> {
             int age = state.getValue(HangingWartBlock.AGE);
@@ -316,14 +314,27 @@ public class SWBlockStateProvider extends BlueprintBlockStateProvider {
         });
     }
 
-    private void log(RegistryObject<Block> block, String name) {
+    private BlockModelBuilder hangingCrop(String name, ResourceLocation texture) {
         BlockModelBuilder model = models().getBuilder(name)
-                .parent(unchecked(mcLoc("block/rotated_pillar_block")))
-                .texture("top", modLoc("block/" + name + "_top"))
-                .texture("bottom", modLoc("block/" + name + "_bottom"))
-                .texture("side", modLoc("block/" + name + "_side"));
+                .texture("crop", texture)
+                .texture("particle", "#crop");
+        model.ao(false);
+        model.renderType("minecraft:cutout");
 
-        simpleBlockWithItem(block.get(), model);
+        for (int x : new int[]{4, 12}) {
+            var plane = model.element().from(x, 1, 0).to(x, 16, 16);
+            plane.face(Direction.EAST).uvs(0, 0, 16, 16).texture("#crop").end();
+            plane.face(Direction.WEST).uvs(0, 0, 16, 16).texture("#crop").end();
+            plane.end();
+        }
+
+        for (int z : new int[]{4, 12}) {
+            var plane = model.element().from(0, 1, z).to(16, 16, z);
+            plane.face(Direction.NORTH).uvs(0, 0, 16, 16).texture("#crop").end();
+            plane.face(Direction.SOUTH).uvs(0, 0, 16, 16).texture("#crop").end();
+            plane.end();
+        }
+        return model;
     }
 
     private static ModelFile unchecked(ResourceLocation location) {

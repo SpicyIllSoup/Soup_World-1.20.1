@@ -33,7 +33,7 @@ public class WorldChestBlock extends AbstractChestBlock<WorldChestBlockEntity> {
     private static final Component TITLE = Component.translatable("container.soupworld.world_chest");
 
     public WorldChestBlock(Properties properties) {
-        super(properties, ModBlockEntities.WORLD_CHEST::get);
+        super(properties, SWBlockEntities.WORLD_CHEST::get);
         this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH));
     }
 
@@ -86,7 +86,7 @@ public class WorldChestBlock extends AbstractChestBlock<WorldChestBlockEntity> {
     @Override
     public <T extends BlockEntity> BlockEntityTicker<T> getTicker(Level level, BlockState state, BlockEntityType<T> type) {
         return level.isClientSide
-                ? createTickerHelper(type, ModBlockEntities.WORLD_CHEST.get(), WorldChestBlockEntity::lidAnimateTick)
+                ? createTickerHelper(type, SWBlockEntities.WORLD_CHEST.get(), WorldChestBlockEntity::lidAnimateTick)
                 : null;
     }
 

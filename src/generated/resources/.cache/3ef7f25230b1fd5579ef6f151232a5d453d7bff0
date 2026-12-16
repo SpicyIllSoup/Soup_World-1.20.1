@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-15T23:30:56.1707497	Block States: soupworld
+// 1.20.1	2026-12-16T00:19:59.7160455	Block States: soupworld
 162b031d7b4a9de181a35a9f2265f03ad3cc8b5c assets/soupworld/blockstates/ashen_nether_bricks.json
 85bf91ed045de749f223c868c1d9746123a7a854 assets/soupworld/blockstates/ashen_nether_bricks_fence.json
 12bee11ce80e48a7ac198bf2d953e03a33cc513e assets/soupworld/blockstates/ashen_nether_bricks_slab.json
@@ -208,9 +208,9 @@ e49a991c7afd4ee61266610942f429d8d2562b36 assets/soupworld/models/block/warped_ro
 c66d21eedf8fd94c3cc2cfb908fe7dc410e5c78e assets/soupworld/models/block/warped_root_thatch_stairs_outer_top.json
 2eedbba77955c1c23258254afad4e2332c09ea76 assets/soupworld/models/block/warped_root_thatch_stairs_top.json
 18447c8ad7cf1557079188c0a143b0a90cc750a5 assets/soupworld/models/block/warped_wart_sack.json
-2281ab6cbd9ce502a6d4eebfc7f193bde23f058a assets/soupworld/models/block/warped_wart_stage0.json
-e6f89d7b77b0e997228fd2d700515109734c4ecc assets/soupworld/models/block/warped_wart_stage1.json
-57d778f3ded290e7a64eca211980e1ec5995b6e2 assets/soupworld/models/block/warped_wart_stage2.json
+f8234c2d2882bac9aacd2edbd433684ece94eaf8 assets/soupworld/models/block/warped_wart_stage0.json
+b97051f73e3a018ec10c13214dfd72a3f8adad3e assets/soupworld/models/block/warped_wart_stage1.json
+cd88b863a6a196e0be4c1c5f746d1b549cab2773 assets/soupworld/models/block/warped_wart_stage2.json
 320daf72c5849563825d1a60984be4b53ee67964 assets/soupworld/models/block/wither_bone_block.json
 8ec1c29db1d934f8cecd93d9862a9674604e8171 assets/soupworld/models/block/wither_bone_block_horizontal.json
 f105c225def5c2a406cab5c02f6b08774a37e9de assets/soupworld/models/block/world_chest.json

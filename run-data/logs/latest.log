@@ -1,79 +1,79 @@
-[15dic.2026 23:30:41.550] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgedatauserdev, --assetIndex, 5, --assetsDir, C:\Users\angel\.gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 47.4.28, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --mod, soupworld, --all, --output, C:\mods\Soup's World\src\generated\resources, --existing, C:\mods\Soup's World\src\main\resources, --mixin.config, soupworld.mixins.json]
-[15dic.2026 23:30:41.550] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.16 by Microsoft; OS Windows 11 arch amd64 version 10.0
-[15dic.2026 23:30:41.698] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgedatauserdev
-[15dic.2026 23:30:41.753] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/angel/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23132!/ Service=ModLauncher Env=CLIENT
-[15dic.2026 23:30:42.060] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\angel\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.4.28\2f0765ea31561e9dfaf8eb8b54ac0548cd857559\javafmllanguage-1.20.1-47.4.28.jar is missing mods.toml file
-[15dic.2026 23:30:42.060] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\angel\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.4.28\4e54a5f415a61888bd9c5d61b140ae5f86bf665f\lowcodelanguage-1.20.1-47.4.28.jar is missing mods.toml file
-[15dic.2026 23:30:42.070] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\angel\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.4.28\4d3efb7da0466927cc5b1e4487c3d3c33ba842d0\mclanguage-1.20.1-47.4.28.jar is missing mods.toml file
-[15dic.2026 23:30:42.074] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\angel\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.4.28\99808794b6f9f27ca527ad9db1203409fb8552f8\fmlcore-1.20.1-47.4.28.jar is missing mods.toml file
-[15dic.2026 23:30:42.381] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 3 dependencies adding them to mods collection
-[15dic.2026 23:30:44.994] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
-[15dic.2026 23:30:45.029] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgedatauserdev' with arguments [--gameDir, ., --assetsDir, C:\Users\angel\.gradle\caches\forge_gradle\assets, --assetIndex, 5, --mod, soupworld, --all, --output, C:\mods\Soup's World\src\generated\resources, --existing, C:\mods\Soup's World\src\main\resources]
-[15dic.2026 23:30:45.179] [main/WARN] [mixin/]: Reference map 'soupworld.refmap.json' for soupworld.mixins.json could not be read. If this is a development environment you can ignore this message
-[15dic.2026 23:30:45.554] [main/INFO] [mixin/]: Remapping refMap Platform-forge-1.20.1-forge-refmap.json using C:\mods\Soup's World/build/createSrgToMcp/output.srg
-[15dic.2026 23:30:45.560] [main/INFO] [mixin/]: Remapping refMap Platform-common-1.20.1-common-refmap.json using C:\mods\Soup's World/build/createSrgToMcp/output.srg
-[15dic.2026 23:30:45.564] [main/INFO] [mixin/]: Remapping refMap VanillaBackport-common-1.20.1-common-refmap.json using C:\mods\Soup's World/build/createSrgToMcp/output.srg
-[15dic.2026 23:30:45.566] [main/INFO] [mixin/]: Remapping refMap VanillaBackport-forge-1.20.1-forge-refmap.json using C:\mods\Soup's World/build/createSrgToMcp/output.srg
-[15dic.2026 23:30:45.568] [main/INFO] [mixin/]: Remapping refMap blueprint.refmap.json using C:\mods\Soup's World/build/createSrgToMcp/output.srg
-[15dic.2026 23:30:45.579] [main/INFO] [mixin/]: Remapping refMap xaerolib.refmap.json using C:\mods\Soup's World/build/createSrgToMcp/output.srg
-[15dic.2026 23:30:45.579] [main/INFO] [mixin/]: Remapping refMap xaerolib.refmap.json using C:\mods\Soup's World/build/createSrgToMcp/output.srg
-[15dic.2026 23:30:45.582] [main/INFO] [mixin/]: Remapping refMap xaerominimap.refmap.json using C:\mods\Soup's World/build/createSrgToMcp/output.srg
-[15dic.2026 23:30:45.584] [main/INFO] [mixin/]: Remapping refMap xaerominimap.refmap.json using C:\mods\Soup's World/build/createSrgToMcp/output.srg
-[15dic.2026 23:30:45.586] [main/INFO] [mixin/]: Remapping refMap xaerominimap.refmap.json using C:\mods\Soup's World/build/createSrgToMcp/output.srg
-[15dic.2026 23:30:45.588] [main/INFO] [mixin/]: Remapping refMap xaerominimap.refmap.json using C:\mods\Soup's World/build/createSrgToMcp/output.srg
-[15dic.2026 23:30:45.589] [main/INFO] [mixin/]: Remapping refMap xaeroworldmap.refmap.json using C:\mods\Soup's World/build/createSrgToMcp/output.srg
-[15dic.2026 23:30:45.591] [main/INFO] [mixin/]: Remapping refMap xaeroworldmap.refmap.json using C:\mods\Soup's World/build/createSrgToMcp/output.srg
-[15dic.2026 23:30:46.434] [main/WARN] [mixin/]: Error loading class: net/mehvahdjukaar/moonlight/api/set/leaves/LeavesType (java.lang.ClassNotFoundException: net.mehvahdjukaar.moonlight.api.set.leaves.LeavesType)
-[15dic.2026 23:30:46.438] [main/WARN] [mixin/]: Error loading class: net/mehvahdjukaar/stone_zone/api/set/stone/StoneType (java.lang.ClassNotFoundException: net.mehvahdjukaar.stone_zone.api.set.stone.StoneType)
-[15dic.2026 23:30:46.438] [main/WARN] [mixin/]: Error loading class: net/mehvahdjukaar/moonlight/api/set/wood/WoodType (java.lang.ClassNotFoundException: net.mehvahdjukaar.moonlight.api.set.wood.WoodType)
-[15dic.2026 23:30:46.440] [main/WARN] [mixin/]: Error loading class: jeresources/api/util/BiomeHelper (java.lang.ClassNotFoundException: jeresources.api.util.BiomeHelper)
-[15dic.2026 23:30:46.442] [main/WARN] [mixin/]: Error loading class: yalter/mousetweaks/Main (java.lang.ClassNotFoundException: yalter.mousetweaks.Main)
-[15dic.2026 23:30:47.028] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
-[15dic.2026 23:30:47.123] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [soupworld]
-[15dic.2026 23:30:53.440] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.28, for MC 1.20.1 with MCP 20230612.114412
-[15dic.2026 23:30:53.448] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.28 Initialized
-[15dic.2026 23:30:53.685] [modloading-worker-0/INFO] [xaero.hud.minimap.MinimapLogs/]: Xaero's Minimap: World Map found!
-[15dic.2026 23:30:53.685] [modloading-worker-0/INFO] [xaero.hud.minimap.MinimapLogs/]: No Optifine!
-[15dic.2026 23:30:53.685] [modloading-worker-0/INFO] [xaero.hud.minimap.MinimapLogs/]: Xaero's Minimap: No Vivecraft!
-[15dic.2026 23:30:53.735] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Registering common data for channel xaerolib:main!
-[15dic.2026 23:30:53.823] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Registering client data for channel xaerolib:main!
-[15dic.2026 23:30:53.874] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading primary common config for channel xaerolib:main!
-[15dic.2026 23:30:53.887] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading server config profiles for channel xaerolib:main!
-[15dic.2026 23:30:53.897] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading primary client config for channel xaerolib:main!
-[15dic.2026 23:30:53.903] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading client config profiles for channel xaerolib:main!
-[15dic.2026 23:30:53.910] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Registering common data for channel xaeroworldmap:main!
-[15dic.2026 23:30:54.062] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Registering client data for channel xaeroworldmap:main!
-[15dic.2026 23:30:54.181] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading primary common config for channel xaeroworldmap:main!
-[15dic.2026 23:30:54.186] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading server config profiles for channel xaeroworldmap:main!
-[15dic.2026 23:30:54.191] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading primary client config for channel xaeroworldmap:main!
-[15dic.2026 23:30:54.198] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading client config profiles for channel xaeroworldmap:main!
-[15dic.2026 23:30:54.204] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Registering common data for channel xaerominimap:main!
-[15dic.2026 23:30:54.246] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Registering client data for channel xaerominimap:main!
-[15dic.2026 23:30:54.307] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading primary common config for channel xaerominimap:main!
-[15dic.2026 23:30:54.337] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading server config profiles for channel xaerominimap:main!
-[15dic.2026 23:30:54.346] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading primary client config for channel xaerominimap:main!
-[15dic.2026 23:30:54.353] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading client config profiles for channel xaerominimap:main!
-[15dic.2026 23:30:54.564] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager...
-[15dic.2026 23:30:54.569] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager took 2.912 milliseconds
-[15dic.2026 23:30:55.582] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/angel/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.28_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.4.28_mapped_parchment_2023.09.03-1.20.1.jar%23191!/assets/.mcassetsroot' uses unexpected schema
-[15dic.2026 23:30:55.582] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/angel/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.28_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.4.28_mapped_parchment_2023.09.03-1.20.1.jar%23191!/data/.mcassetsroot' uses unexpected schema
-[15dic.2026 23:30:55.791] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Block States: soupworld
-[15dic.2026 23:30:56.012] [main/INFO] [net.minecraft.data.DataGenerator/]: Block States: soupworld finished after 221 ms
-[15dic.2026 23:30:56.012] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Item Models: soupworld
-[15dic.2026 23:30:56.042] [main/INFO] [net.minecraft.data.DataGenerator/]: Item Models: soupworld finished after 28 ms
-[15dic.2026 23:30:56.042] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Languages: en_us
-[15dic.2026 23:30:56.044] [main/INFO] [net.minecraft.data.DataGenerator/]: Languages: en_us finished after 1 ms
-[15dic.2026 23:30:56.044] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Languages: es_mx
-[15dic.2026 23:30:56.044] [main/INFO] [net.minecraft.data.DataGenerator/]: Languages: es_mx finished after 1 ms
-[15dic.2026 23:30:56.044] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:block mod id soupworld
-[15dic.2026 23:30:56.058] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:block mod id soupworld finished after 16 ms
-[15dic.2026 23:30:56.058] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:item mod id soupworld
-[15dic.2026 23:30:56.064] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:item mod id soupworld finished after 2 ms
-[15dic.2026 23:30:56.064] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Recipes
-[15dic.2026 23:30:56.112] [main/INFO] [net.minecraft.data.DataGenerator/]: Recipes finished after 47 ms
-[15dic.2026 23:30:56.112] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Loot Tables
-[15dic.2026 23:30:56.160] [main/INFO] [net.minecraft.data.DataGenerator/]: Loot Tables finished after 48 ms
-[15dic.2026 23:30:56.162] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Global Loot Modifiers : soupworld
-[15dic.2026 23:30:56.164] [main/INFO] [net.minecraft.data.DataGenerator/]: Global Loot Modifiers : soupworld finished after 7 ms
-[15dic.2026 23:30:56.164] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 378 ms
-[15dic.2026 23:30:56.227] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 619, old count: 616, new count: 620, removed stale: 0, written: 3
+[16dic.2026 00:19:46.207] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgedatauserdev, --assetIndex, 5, --assetsDir, C:\Users\angel\.gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 47.4.28, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --mod, soupworld, --all, --output, C:\mods\Soup's World\src\generated\resources, --existing, C:\mods\Soup's World\src\main\resources, --mixin.config, soupworld.mixins.json]
+[16dic.2026 00:19:46.215] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.16 by Microsoft; OS Windows 11 arch amd64 version 10.0
+[16dic.2026 00:19:46.385] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgedatauserdev
+[16dic.2026 00:19:46.472] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/angel/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23132!/ Service=ModLauncher Env=CLIENT
+[16dic.2026 00:19:46.805] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\angel\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.4.28\2f0765ea31561e9dfaf8eb8b54ac0548cd857559\javafmllanguage-1.20.1-47.4.28.jar is missing mods.toml file
+[16dic.2026 00:19:46.811] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\angel\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.4.28\4e54a5f415a61888bd9c5d61b140ae5f86bf665f\lowcodelanguage-1.20.1-47.4.28.jar is missing mods.toml file
+[16dic.2026 00:19:46.811] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\angel\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.4.28\4d3efb7da0466927cc5b1e4487c3d3c33ba842d0\mclanguage-1.20.1-47.4.28.jar is missing mods.toml file
+[16dic.2026 00:19:46.819] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\angel\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.4.28\99808794b6f9f27ca527ad9db1203409fb8552f8\fmlcore-1.20.1-47.4.28.jar is missing mods.toml file
+[16dic.2026 00:19:47.102] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 3 dependencies adding them to mods collection
+[16dic.2026 00:19:49.601] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[16dic.2026 00:19:49.640] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgedatauserdev' with arguments [--gameDir, ., --assetsDir, C:\Users\angel\.gradle\caches\forge_gradle\assets, --assetIndex, 5, --mod, soupworld, --all, --output, C:\mods\Soup's World\src\generated\resources, --existing, C:\mods\Soup's World\src\main\resources]
+[16dic.2026 00:19:49.788] [main/WARN] [mixin/]: Reference map 'soupworld.refmap.json' for soupworld.mixins.json could not be read. If this is a development environment you can ignore this message
+[16dic.2026 00:19:50.077] [main/INFO] [mixin/]: Remapping refMap Platform-forge-1.20.1-forge-refmap.json using C:\mods\Soup's World/build/createSrgToMcp/output.srg
+[16dic.2026 00:19:50.080] [main/INFO] [mixin/]: Remapping refMap Platform-common-1.20.1-common-refmap.json using C:\mods\Soup's World/build/createSrgToMcp/output.srg
+[16dic.2026 00:19:50.086] [main/INFO] [mixin/]: Remapping refMap VanillaBackport-common-1.20.1-common-refmap.json using C:\mods\Soup's World/build/createSrgToMcp/output.srg
+[16dic.2026 00:19:50.088] [main/INFO] [mixin/]: Remapping refMap VanillaBackport-forge-1.20.1-forge-refmap.json using C:\mods\Soup's World/build/createSrgToMcp/output.srg
+[16dic.2026 00:19:50.090] [main/INFO] [mixin/]: Remapping refMap blueprint.refmap.json using C:\mods\Soup's World/build/createSrgToMcp/output.srg
+[16dic.2026 00:19:50.101] [main/INFO] [mixin/]: Remapping refMap xaerolib.refmap.json using C:\mods\Soup's World/build/createSrgToMcp/output.srg
+[16dic.2026 00:19:50.103] [main/INFO] [mixin/]: Remapping refMap xaerolib.refmap.json using C:\mods\Soup's World/build/createSrgToMcp/output.srg
+[16dic.2026 00:19:50.105] [main/INFO] [mixin/]: Remapping refMap xaerominimap.refmap.json using C:\mods\Soup's World/build/createSrgToMcp/output.srg
+[16dic.2026 00:19:50.105] [main/INFO] [mixin/]: Remapping refMap xaerominimap.refmap.json using C:\mods\Soup's World/build/createSrgToMcp/output.srg
+[16dic.2026 00:19:50.108] [main/INFO] [mixin/]: Remapping refMap xaerominimap.refmap.json using C:\mods\Soup's World/build/createSrgToMcp/output.srg
+[16dic.2026 00:19:50.110] [main/INFO] [mixin/]: Remapping refMap xaerominimap.refmap.json using C:\mods\Soup's World/build/createSrgToMcp/output.srg
+[16dic.2026 00:19:50.112] [main/INFO] [mixin/]: Remapping refMap xaeroworldmap.refmap.json using C:\mods\Soup's World/build/createSrgToMcp/output.srg
+[16dic.2026 00:19:50.114] [main/INFO] [mixin/]: Remapping refMap xaeroworldmap.refmap.json using C:\mods\Soup's World/build/createSrgToMcp/output.srg
+[16dic.2026 00:19:50.988] [main/WARN] [mixin/]: Error loading class: net/mehvahdjukaar/moonlight/api/set/leaves/LeavesType (java.lang.ClassNotFoundException: net.mehvahdjukaar.moonlight.api.set.leaves.LeavesType)
+[16dic.2026 00:19:51.001] [main/WARN] [mixin/]: Error loading class: net/mehvahdjukaar/stone_zone/api/set/stone/StoneType (java.lang.ClassNotFoundException: net.mehvahdjukaar.stone_zone.api.set.stone.StoneType)
+[16dic.2026 00:19:51.003] [main/WARN] [mixin/]: Error loading class: net/mehvahdjukaar/moonlight/api/set/wood/WoodType (java.lang.ClassNotFoundException: net.mehvahdjukaar.moonlight.api.set.wood.WoodType)
+[16dic.2026 00:19:51.003] [main/WARN] [mixin/]: Error loading class: jeresources/api/util/BiomeHelper (java.lang.ClassNotFoundException: jeresources.api.util.BiomeHelper)
+[16dic.2026 00:19:51.006] [main/WARN] [mixin/]: Error loading class: yalter/mousetweaks/Main (java.lang.ClassNotFoundException: yalter.mousetweaks.Main)
+[16dic.2026 00:19:51.682] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[16dic.2026 00:19:51.794] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [soupworld]
+[16dic.2026 00:19:57.452] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.28, for MC 1.20.1 with MCP 20230612.114412
+[16dic.2026 00:19:57.462] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.28 Initialized
+[16dic.2026 00:19:57.632] [modloading-worker-0/INFO] [xaero.hud.minimap.MinimapLogs/]: Xaero's Minimap: World Map found!
+[16dic.2026 00:19:57.632] [modloading-worker-0/INFO] [xaero.hud.minimap.MinimapLogs/]: No Optifine!
+[16dic.2026 00:19:57.632] [modloading-worker-0/INFO] [xaero.hud.minimap.MinimapLogs/]: Xaero's Minimap: No Vivecraft!
+[16dic.2026 00:19:57.683] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Registering common data for channel xaerolib:main!
+[16dic.2026 00:19:57.752] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Registering client data for channel xaerolib:main!
+[16dic.2026 00:19:57.794] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading primary common config for channel xaerolib:main!
+[16dic.2026 00:19:57.812] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading server config profiles for channel xaerolib:main!
+[16dic.2026 00:19:57.820] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading primary client config for channel xaerolib:main!
+[16dic.2026 00:19:57.827] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading client config profiles for channel xaerolib:main!
+[16dic.2026 00:19:57.834] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Registering common data for channel xaeroworldmap:main!
+[16dic.2026 00:19:57.948] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Registering client data for channel xaeroworldmap:main!
+[16dic.2026 00:19:58.072] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading primary common config for channel xaeroworldmap:main!
+[16dic.2026 00:19:58.078] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading server config profiles for channel xaeroworldmap:main!
+[16dic.2026 00:19:58.084] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading primary client config for channel xaeroworldmap:main!
+[16dic.2026 00:19:58.089] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading client config profiles for channel xaeroworldmap:main!
+[16dic.2026 00:19:58.098] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Registering common data for channel xaerominimap:main!
+[16dic.2026 00:19:58.150] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Registering client data for channel xaerominimap:main!
+[16dic.2026 00:19:58.227] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading primary common config for channel xaerominimap:main!
+[16dic.2026 00:19:58.244] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading server config profiles for channel xaerominimap:main!
+[16dic.2026 00:19:58.244] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading primary client config for channel xaerominimap:main!
+[16dic.2026 00:19:58.254] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading client config profiles for channel xaerominimap:main!
+[16dic.2026 00:19:58.372] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager...
+[16dic.2026 00:19:58.372] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager took 4.085 milliseconds
+[16dic.2026 00:19:59.208] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/angel/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.28_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.4.28_mapped_parchment_2023.09.03-1.20.1.jar%23191!/assets/.mcassetsroot' uses unexpected schema
+[16dic.2026 00:19:59.208] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/angel/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.28_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.4.28_mapped_parchment_2023.09.03-1.20.1.jar%23191!/data/.mcassetsroot' uses unexpected schema
+[16dic.2026 00:19:59.396] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Block States: soupworld
+[16dic.2026 00:19:59.565] [main/INFO] [net.minecraft.data.DataGenerator/]: Block States: soupworld finished after 169 ms
+[16dic.2026 00:19:59.565] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Item Models: soupworld
+[16dic.2026 00:19:59.589] [main/INFO] [net.minecraft.data.DataGenerator/]: Item Models: soupworld finished after 23 ms
+[16dic.2026 00:19:59.589] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Languages: en_us
+[16dic.2026 00:19:59.589] [main/INFO] [net.minecraft.data.DataGenerator/]: Languages: en_us finished after 1 ms
+[16dic.2026 00:19:59.589] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Languages: es_mx
+[16dic.2026 00:19:59.589] [main/INFO] [net.minecraft.data.DataGenerator/]: Languages: es_mx finished after 1 ms
+[16dic.2026 00:19:59.589] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:block mod id soupworld
+[16dic.2026 00:19:59.605] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:block mod id soupworld finished after 16 ms
+[16dic.2026 00:19:59.605] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:item mod id soupworld
+[16dic.2026 00:19:59.605] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:item mod id soupworld finished after 1 ms
+[16dic.2026 00:19:59.605] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Recipes
+[16dic.2026 00:19:59.667] [main/INFO] [net.minecraft.data.DataGenerator/]: Recipes finished after 51 ms
+[16dic.2026 00:19:59.667] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Loot Tables
+[16dic.2026 00:19:59.711] [main/INFO] [net.minecraft.data.DataGenerator/]: Loot Tables finished after 45 ms
+[16dic.2026 00:19:59.711] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Global Loot Modifiers : soupworld
+[16dic.2026 00:19:59.716] [main/INFO] [net.minecraft.data.DataGenerator/]: Global Loot Modifiers : soupworld finished after 8 ms
+[16dic.2026 00:19:59.716] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 325 ms
+[16dic.2026 00:19:59.779] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 619, old count: 619, new count: 620, removed stale: 0, written: 3

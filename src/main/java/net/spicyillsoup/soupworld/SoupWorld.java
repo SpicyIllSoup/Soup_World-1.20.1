@@ -24,14 +24,15 @@ import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.spicyillsoup.soupworld.block.SWBlocks;
-import net.spicyillsoup.soupworld.block.custom.ModBlockEntities;
+import net.spicyillsoup.soupworld.block.custom.SWBlockEntities;
 import net.spicyillsoup.soupworld.effect.SWEffects;
 import net.spicyillsoup.soupworld.entity.AshenArrow;
-import net.spicyillsoup.soupworld.entity.ModEntities;
+import net.spicyillsoup.soupworld.entity.SWEntities;
 import net.spicyillsoup.soupworld.item.CreativeTab;
 import net.spicyillsoup.soupworld.item.PotionBrewingRecipe;
 import net.spicyillsoup.soupworld.item.SWItems;
 import net.spicyillsoup.soupworld.loot.SWLootModifiers;
+import net.spicyillsoup.soupworld.worldgen.SWFeatures;
 import org.slf4j.Logger;
 import com.teamabnormals.blueprint.core.util.registry.RegistryHelper;
 
@@ -59,13 +60,14 @@ public class SoupWorld
         CreativeTab.register(modEventBus);
         SWBlocks.register(modEventBus);
         SWItems.register(modEventBus);
-        ModBlockEntities.register(modEventBus);
-        ModEntities.register(modEventBus);
+        SWBlockEntities.register(modEventBus);
+        SWEntities.register(modEventBus);
         SWEffects.register(modEventBus);
         SWLootModifiers.register(modEventBus);
         BlueprintBoatTypes.registerType(SWItems.CHARRED_BOAT_TYPE,
                 SWItems.CHARRED_BOAT::get, SWItems.CHARRED_CHEST_BOAT::get,
                 SWBlocks.CHARRED_PLANKS::get, false);
+        SWFeatures.register(modEventBus);
 
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
