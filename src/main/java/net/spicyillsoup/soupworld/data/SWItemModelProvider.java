@@ -9,17 +9,15 @@ import net.minecraft.server.packs.PackType;
 import net.minecraft.world.item.ArmorItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemDisplayContext;
-import net.minecraft.world.item.MinecartItem;
 import net.minecraft.world.item.armortrim.TrimMaterial;
 import net.minecraft.world.item.armortrim.TrimMaterials;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.Blocks;
 import net.minecraftforge.client.model.generators.ModelFile;
 import net.minecraftforge.common.data.ExistingFileHelper;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import net.spicyillsoup.soupworld.SoupWorld;
-import net.spicyillsoup.soupworld.block.SWblocks;
+import net.spicyillsoup.soupworld.block.SWBlocks;
 import net.spicyillsoup.soupworld.item.SWItems;
 
 import java.util.LinkedHashMap;
@@ -47,10 +45,10 @@ public class SWItemModelProvider extends BlueprintItemModelProvider {
 
     @Override
     protected void registerModels() {
-        FenceItem(SWblocks.ASHEN_NETHER_BRICKS_FENCE, SWblocks.ASHEN_NETHER_BRICKS);
-        FenceItem(SWblocks.WARPED_NETHER_BRICKS_FENCE, SWblocks.WARPED_NETHER_BRICKS);
-        FenceItem(SWblocks.CHARRED_FENCE, SWblocks.CHARRED_PLANKS);
-        ButtonItem(SWblocks.CHARRED_BUTTON, SWblocks.CHARRED_PLANKS);
+        FenceItem(SWBlocks.ASHEN_NETHER_BRICKS_FENCE, SWBlocks.ASHEN_NETHER_BRICKS);
+        FenceItem(SWBlocks.WARPED_NETHER_BRICKS_FENCE, SWBlocks.WARPED_NETHER_BRICKS);
+        FenceItem(SWBlocks.CHARRED_FENCE, SWBlocks.CHARRED_PLANKS);
+        ButtonItem(SWBlocks.CHARRED_BUTTON, SWBlocks.CHARRED_PLANKS);
         trimmedArmorItem(SWItems.GALLOPEDE_SHELL_HELMET);
         for (RegistryObject<Item> item : List.of(
                 SWItems.BLACK_ASH,
@@ -69,7 +67,9 @@ public class SWItemModelProvider extends BlueprintItemModelProvider {
                 SWItems.WARPED_SPORES,
                 SWItems.WITHER_BONE,
                 SWItems.WITHER_BONE_MEAL,
-                SWItems.ASHEN_ARROW)) {
+                SWItems.ASHEN_ARROW,
+                SWItems.CHARRED_CHEST_BOAT,
+                SWItems.CHARRED_BOAT)) {
             String name = item.getId().getPath();
             withExistingParent(name, mcLoc("item/generated")).texture("layer0", modLoc("item/" + name));
         }

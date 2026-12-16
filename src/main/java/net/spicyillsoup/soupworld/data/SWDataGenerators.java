@@ -45,5 +45,6 @@ public class SWDataGenerators {
         generator.addProvider(server, new SWRecipeProvider(output));
         generator.addProvider(server, new LootTableProvider(output, Set.of(),
                 List.of(new LootTableProvider.SubProviderEntry(SWBlockLoot::new, LootContextParamSets.BLOCK))));
+        generator.addProvider(server, new SWGlobalLootModifierProvider(output));
     }
 }

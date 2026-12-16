@@ -5,7 +5,7 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.portal.PortalForcer;
-import net.spicyillsoup.soupworld.block.SWblocks;
+import net.spicyillsoup.soupworld.block.SWBlocks;
 import org.objectweb.asm.Opcodes;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
@@ -29,6 +29,6 @@ public abstract class PortalForcerMixin {
             )
     )
     private Block soupworld$portalFrameBlock() {
-        return this.level.dimension() == Level.NETHER ? SWblocks.GLOWING_OBSIDIAN.get() : Blocks.OBSIDIAN;
+        return this.level.dimension() == Level.NETHER ? SWBlocks.GLOWING_OBSIDIAN.get() : Blocks.OBSIDIAN;
     }
 }

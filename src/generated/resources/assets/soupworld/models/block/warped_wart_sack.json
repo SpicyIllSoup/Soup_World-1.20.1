@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "soupworld:block/warped_wart_sack_bottom",
+    "side": "soupworld:block/warped_wart_sack_side",
+    "top": "soupworld:block/warped_wart_sack_top"
+  }
+}

@@ -1,8 +1,14 @@
 {
   "values": [
     "soupworld:twisted_shroomlight",
+    "soupworld:twisted_shroomfruit_crate",
     "soupworld:hollow_twisted_shroomlight",
     "soupworld:hollow_shroomlight",
+    "soupworld:shroomfruit_crate",
+    "soupworld:charred_cherry_log",
+    "soupworld:charred_cherry_wood",
+    "soupworld:charred_stripped_cherry_log",
+    "soupworld:charred_stripped_cherry_wood",
     "soupworld:charred_planks",
     "soupworld:charred_stairs",
     "soupworld:charred_slab",

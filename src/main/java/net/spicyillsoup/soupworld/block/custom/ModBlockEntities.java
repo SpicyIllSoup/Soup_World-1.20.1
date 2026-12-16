@@ -6,7 +6,7 @@ import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import net.spicyillsoup.soupworld.SoupWorld;
-import net.spicyillsoup.soupworld.block.SWblocks;
+import net.spicyillsoup.soupworld.block.SWBlocks;
 import net.spicyillsoup.soupworld.entity.WorldChestBlockEntity;
 
 public class ModBlockEntities {
@@ -15,7 +15,7 @@ public class ModBlockEntities {
 
     public static final RegistryObject<BlockEntityType<WorldChestBlockEntity>> WORLD_CHEST =
             BLOCK_ENTITIES.register("world_chest", () ->
-                    BlockEntityType.Builder.of(WorldChestBlockEntity::new, SWblocks.WORLD_CHEST.get()).build(null));
+                    BlockEntityType.Builder.of(WorldChestBlockEntity::new, SWBlocks.WORLD_CHEST.get()).build(null));
 
     public static void register(IEventBus eventBus) {
         BLOCK_ENTITIES.register(eventBus);

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "soupworld:warped_wart_sack"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "item": "soupworld:warped_wart"
+  }
+}

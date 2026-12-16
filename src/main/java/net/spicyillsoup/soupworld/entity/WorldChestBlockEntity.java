@@ -13,7 +13,7 @@ import net.minecraft.world.level.block.entity.ChestLidController;
 import net.minecraft.world.level.block.entity.ContainerOpenersCounter;
 import net.minecraft.world.level.block.entity.LidBlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
-import net.spicyillsoup.soupworld.block.SWblocks;
+import net.spicyillsoup.soupworld.block.SWBlocks;
 import net.spicyillsoup.soupworld.block.custom.ModBlockEntities;
 import net.spicyillsoup.soupworld.world.WorldChestContainer;
 import net.spicyillsoup.soupworld.world.WorldChestData;
@@ -36,7 +36,7 @@ public class WorldChestBlockEntity extends BlockEntity implements LidBlockEntity
 
         @Override
         protected void openerCountChanged(Level level, BlockPos pos, BlockState state, int oldCount, int newCount) {
-            level.blockEvent(pos, SWblocks.WORLD_CHEST.get(), 1, newCount);
+            level.blockEvent(pos, SWBlocks.WORLD_CHEST.get(), 1, newCount);
         }
 
         @Override

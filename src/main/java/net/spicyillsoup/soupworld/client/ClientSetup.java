@@ -2,6 +2,7 @@ package net.spicyillsoup.soupworld.client;
 
 import net.minecraft.client.renderer.ItemBlockRenderTypes;
 import net.minecraft.client.renderer.RenderType;
+import net.minecraft.client.renderer.Sheets;
 import net.minecraft.client.renderer.entity.LivingEntityRenderer;
 import net.minecraft.world.entity.EntityType;
 import net.minecraftforge.api.distmarker.Dist;
@@ -12,7 +13,7 @@ import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import net.spicyillsoup.soupworld.SoupWorld;
-import net.spicyillsoup.soupworld.block.SWblocks;
+import net.spicyillsoup.soupworld.block.SWBlocks;
 import net.spicyillsoup.soupworld.block.custom.ModBlockEntities;
 import net.spicyillsoup.soupworld.entity.ModEntities;
 
@@ -35,8 +36,9 @@ public class ClientSetup {
     @SubscribeEvent
     public static void onClientSetup(FMLClientSetupEvent event) {
         event.enqueueWork(() -> {
-            ItemBlockRenderTypes.setRenderLayer(SWblocks.CRIMSON_ROOT_THATCH.get(), RenderType.cutoutMipped());
-            ItemBlockRenderTypes.setRenderLayer(SWblocks.WARPED_ROOT_THATCH.get(), RenderType.cutoutMipped());
+            ItemBlockRenderTypes.setRenderLayer(SWBlocks.CRIMSON_ROOT_THATCH.get(), RenderType.cutoutMipped());
+            ItemBlockRenderTypes.setRenderLayer(SWBlocks.WARPED_ROOT_THATCH.get(), RenderType.cutoutMipped());
+            Sheets.addWoodType(SWBlocks.CHARRED);
         });
     }
     @SubscribeEvent

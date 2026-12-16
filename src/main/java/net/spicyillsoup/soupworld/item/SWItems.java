@@ -1,15 +1,20 @@
 package net.spicyillsoup.soupworld.item;
 
+import com.teamabnormals.blueprint.common.item.BlueprintBoatItem;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.ArmorItem;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemNameBlockItem;
+import net.minecraft.world.item.SignItem;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import net.spicyillsoup.soupworld.SoupWorld;
+import net.spicyillsoup.soupworld.block.SWBlocks;
 import net.spicyillsoup.soupworld.item.custom.AshenArrowItem;
 import net.spicyillsoup.soupworld.item.custom.DrinkableItem;
 import net.spicyillsoup.soupworld.item.custom.StriderBucket;
@@ -41,7 +46,7 @@ public class SWItems
     public static final RegistryObject<Item> HOGLIN_TUSK = ITEMS.register("hoglin_tusk",
             () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> WARPED_WART = ITEMS.register("warped_wart",
-            () -> new Item(new Item.Properties()));
+            () -> new ItemNameBlockItem(SWBlocks.WARPED_WART.get(), new Item.Properties()));
     public static final RegistryObject<Item> WARPED_SPORES = ITEMS.register("warped_spores",
             () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> WITHER_BONE = ITEMS.register("wither_bone",
@@ -56,6 +61,13 @@ public class SWItems
             () -> new DrinkableItem(new Item.Properties().food(SWFoods.TWISTED_SHROOMJUICE).stacksTo(16)));
     public static final RegistryObject<Item> GALLOPEDE_SHELL_HELMET = ITEMS.register("gallopede_shell_helmet",
             () -> new ArmorItem(SWArmorMaterials.GALLOPEDE, ArmorItem.Type.HELMET, new Item.Properties()));
+
+    public static final ResourceLocation CHARRED_BOAT_TYPE = new ResourceLocation(SoupWorld.MOD_ID, "charred");
+
+    public static final RegistryObject<Item> CHARRED_BOAT = ITEMS.register("charred_boat",
+            () -> new BlueprintBoatItem(false, CHARRED_BOAT_TYPE, new Item.Properties().stacksTo(1)));
+    public static final RegistryObject<Item> CHARRED_CHEST_BOAT = ITEMS.register("charred_chest_boat",
+            () -> new BlueprintBoatItem(true, CHARRED_BOAT_TYPE, new Item.Properties().stacksTo(1)));
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);

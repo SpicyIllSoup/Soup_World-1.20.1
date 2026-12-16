@@ -1,2 +1,6 @@
-// 1.20.1	2026-12-12T18:37:05.7596176	Tags for minecraft:item mod id soupworld
+// 1.20.1	2026-12-15T19:35:58.9628966	Tags for minecraft:item mod id soupworld
 f73f5c03a89cbd7dfb190869bcef23cc265621cc data/minecraft/tags/items/arrows.json
+f439284ef417d0e89e17cf113923bb948f5c4d71 data/minecraft/tags/items/boats.json
+1ff0ae18f80830e5537ea7c8196f7c5723ce56b7 data/minecraft/tags/items/chest_boats.json
+37e455bf9a4d078cf208e1348091f90ba1fc9fa7 data/minecraft/tags/items/trimmable_armor.json
+f5345a966ad1b526ca466bcbfdb336a8ef6f819f data/soupworld/tags/items/shroomjuice.json

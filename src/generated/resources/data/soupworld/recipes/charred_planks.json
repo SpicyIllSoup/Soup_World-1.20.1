@@ -1,10 +1,13 @@
 {
-  "type": "minecraft:smoking",
-  "category": "food",
-  "cookingtime": 400,
-  "experience": 0.35,
-  "ingredient": {
-    "tag": "minecraft:planks"
-  },
-  "result": "soupworld:charred_planks"
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "soupworld:charred_cherry_log"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "item": "soupworld:charred_planks"
+  }
 }

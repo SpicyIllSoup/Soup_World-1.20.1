@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "soupworld:twisted_shroomfruit_from_crate"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_twisted_shroomfruit_block": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "soupworld:twisted_shroomfruit_crate"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_twisted_shroomfruit_block",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "soupworld:twisted_shroomfruit_from_crate"
+    ]
+  },
+  "sends_telemetry_event": false
+}

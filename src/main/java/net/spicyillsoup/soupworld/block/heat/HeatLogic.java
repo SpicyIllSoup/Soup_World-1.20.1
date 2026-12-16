@@ -14,7 +14,7 @@ import net.minecraft.world.item.enchantment.EnchantmentHelper;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
-import net.spicyillsoup.soupworld.ModTags;
+import net.spicyillsoup.soupworld.SWTags;
 
 public final class HeatLogic {
     private static final int HEAT_RADIUS = 2;
@@ -25,7 +25,7 @@ public final class HeatLogic {
         for (BlockPos p : BlockPos.betweenClosed(
                 pos.offset(-HEAT_RADIUS, -HEAT_RADIUS, -HEAT_RADIUS),
                 pos.offset(HEAT_RADIUS, HEAT_RADIUS, HEAT_RADIUS))) {
-            if (level.getBlockState(p).is(ModTags.HEAT_SOURCES)) return true;
+            if (level.getBlockState(p).is(SWTags.HEAT_SOURCES)) return true;
         }
         return false;
     }

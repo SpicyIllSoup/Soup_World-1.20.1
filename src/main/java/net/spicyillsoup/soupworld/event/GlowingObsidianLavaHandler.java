@@ -6,7 +6,7 @@ import net.minecraftforge.event.level.BlockEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.spicyillsoup.soupworld.SoupWorld;
-import net.spicyillsoup.soupworld.block.SWblocks;
+import net.spicyillsoup.soupworld.block.SWBlocks;
 
 @Mod.EventBusSubscriber(modid = SoupWorld.MOD_ID)
 public class GlowingObsidianLavaHandler {
@@ -18,6 +18,6 @@ public class GlowingObsidianLavaHandler {
         if (!(event.getLevel() instanceof Level level) || level.dimension() != Level.OVERWORLD) return;
         if (event.getPos().getY() > MAX_Y) return;
 
-        event.setNewState(SWblocks.GLOWING_OBSIDIAN.get().defaultBlockState());
+        event.setNewState(SWBlocks.GLOWING_OBSIDIAN.get().defaultBlockState());
     }
 }

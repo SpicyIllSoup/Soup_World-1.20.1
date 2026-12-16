@@ -1,8 +1,10 @@
-// 1.20.1	2026-12-14T20:55:41.295549	Item Models: soupworld
+// 1.20.1	2026-12-15T19:35:58.9628966	Item Models: soupworld
 f86b8b9f61ff57250db37e4a6346c841ec2e44d2 assets/soupworld/models/item/ashen_arrow.json
 cfab5e2642146f31d0eef1803bae3f95d70b41ed assets/soupworld/models/item/ashen_nether_bricks_fence.json
 4f805b17ef7e1af63a209a624cf0d15f4a46a371 assets/soupworld/models/item/black_ash.json
+f94cd8706f57a57bf732ca18f2ceb1d2ca51ebdd assets/soupworld/models/item/charred_boat.json
 71561bacda23a12b687c52030c5ffc7948bedc96 assets/soupworld/models/item/charred_button.json
+778ac30e0e898b4968bf7ce79b71b70f60414fff assets/soupworld/models/item/charred_chest_boat.json
 b64c48f01014edb5a6987e2763534615576df7ed assets/soupworld/models/item/charred_fence.json
 c210a24c94ecbd3e17abd310d2e2c7f1464d8920 assets/soupworld/models/item/cooked_ribs.json
 b23db9e0bc4eebe64fee17b1b4072a0f861ef22b assets/soupworld/models/item/gallopede_shell.json

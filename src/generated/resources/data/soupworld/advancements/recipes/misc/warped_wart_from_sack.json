@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "soupworld:warped_wart_from_sack"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_warped_wart_sack_block": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "soupworld:warped_wart_sack"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_warped_wart_sack_block",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "soupworld:warped_wart_from_sack"
+    ]
+  },
+  "sends_telemetry_event": false
+}

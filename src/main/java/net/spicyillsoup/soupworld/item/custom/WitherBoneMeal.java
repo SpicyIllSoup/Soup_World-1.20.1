@@ -17,7 +17,7 @@ import net.minecraft.world.level.block.BushBlock;
 import net.minecraft.world.level.block.DoublePlantBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.DoubleBlockHalf;
-import net.spicyillsoup.soupworld.ModTags;
+import net.spicyillsoup.soupworld.SWTags;
 
 public class WitherBoneMeal extends Item {
     public WitherBoneMeal(Properties properties) {
@@ -32,7 +32,7 @@ public class WitherBoneMeal extends Item {
         ItemStack stack = context.getItemInHand();
 
         // 1) Vegetación del Nether: crece con el polvo de wither
-        if (state.is(ModTags.NETHER_VEGETATION)) {
+        if (state.is(SWTags.NETHER_VEGETATION)) {
             if (BoneMealItem.applyBonemeal(stack, level, pos, context.getPlayer())) {
                 if (!level.isClientSide) level.levelEvent(1505, pos, 0);
                 return InteractionResult.sidedSuccess(level.isClientSide);

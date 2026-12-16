@@ -11,8 +11,7 @@ import net.minecraft.world.item.ItemDisplayContext;
 import net.minecraft.world.item.ItemStack;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.api.distmarker.OnlyIn;
-import net.spicyillsoup.soupworld.SoupWorld;
-import net.spicyillsoup.soupworld.block.SWblocks;
+import net.spicyillsoup.soupworld.block.SWBlocks;
 import net.spicyillsoup.soupworld.entity.WorldChestBlockEntity;
 
 @OnlyIn(Dist.CLIENT)
@@ -33,7 +32,7 @@ public class WorldChestItemRenderer extends BlockEntityWithoutLevelRenderer {
     public void renderByItem(ItemStack stack, ItemDisplayContext context, PoseStack poseStack,
                              MultiBufferSource buffer, int light, int overlay) {
         if (blockEntity == null) {
-            blockEntity = new WorldChestBlockEntity(BlockPos.ZERO, SWblocks.WORLD_CHEST.get().defaultBlockState());
+            blockEntity = new WorldChestBlockEntity(BlockPos.ZERO, SWBlocks.WORLD_CHEST.get().defaultBlockState());
         }
         dispatcher.renderItem(blockEntity, poseStack, buffer, light, overlay);
     }

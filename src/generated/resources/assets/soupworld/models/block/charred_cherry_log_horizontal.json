@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "soupworld:block/charred_cherry_log_top",
+    "side": "soupworld:block/charred_cherry_log"
+  }
+}
